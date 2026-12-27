@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta content='text/html; charset=UTF-8' http-equiv='Content-Type'>
+<meta charset='utf-8'>
+<meta content='width=device-width, initial-scale=1.0' name='viewport'>
+<meta content='IE=edge' http-equiv='X-UA-Compatible'>
+<meta content='b83TS9JXSg2H20f7CfIdr6rDuQUbFlcSie3AMpAtvns' name='google-site-verification'>
+<meta content='Free 9-max 100bb cash preflop charts from RangeConverter&#39;s solver: opening ranges for every seat, plus 54 charts for facing a raise or a 3-bet. Free PDF.' name='description'>
+<meta content='index,follow' name='robots'>
+<title>9-Max 100bb Cash Preflop Charts (GTO) | RangeConverter</title>
+<link href='/favicon.ico' rel='icon' sizes='16x16 32x32 48x48'>
+<link href='/apple-touch-icon.png' rel='apple-touch-icon'>
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="NT7YrQY3jvc3k2bsiz710IfHblgplWddDPQW_atYia2hu6NyoZxt02aIfQ914z6OlSDcyadGtjSj4NV8uX4oFQ" />
+<meta content='{&quot;consent&quot;:false,&quot;production&quot;:true,&quot;page&quot;:&quot;browse&quot;,&quot;events&quot;:[],&quot;clarity&quot;:true,&quot;load_tag&quot;:false}' name='rc-signup-funnel'>
+<script src="/assets/signup_funnel-b7171a65c4725c304fb55e325d030182a6b0de6aa9e73e841877a5d8f65a0d56.js" defer="defer" type="module"></script>
+
+<meta content='on' data-turbo-track='reload' name='rc-clarity'>
+<link as='font' crossorigin='anonymous' href='/assets/inter400-a8462f4d0daf38783fb2286c5b030e23eeec803b2766396cb570ea8843ebd7d9.woff2' rel='preload' type='font/woff2'>
+<link rel="stylesheet" href="/assets/public_fonts-c48d1b28dbe40466a85156b981a52da44f4f4d41a31f52975606c7184223f834.css" />
+<link rel="stylesheet" href="/assets/twui-5921c73e83572b027b6bdfcc46612809a8166c747f7c96ee7287d16a204480c6.css" data-turbo-track="reload" media="all" />
+<link rel="stylesheet" href="/assets/application-f8d6fc2bd2a063bd28e960447139eac479ef995f3ce8932907b4565428fd9577.css" data-turbo-track="reload" media="all" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/2.1.4/toastr.min.css" media="all" />
+<script src="/assets/application-b1d3ae828816297f644add0e1dd431a4dac59d03d125e7e0505f3ce359ce8087.js" defer="defer" type="module"></script>
+<link href='https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem' rel='canonical'>
+<meta content='article' property='og:type'>
+<meta content='RangeConverter' property='og:site_name'>
+<meta content='9-Max 100bb Cash Preflop Charts (GTO) | RangeConverter' property='og:title'>
+<meta content='Free 9-max 100bb cash preflop charts from RangeConverter&#39;s solver: opening ranges for every seat, plus 54 charts for facing a raise or a 3-bet. Free PDF.' property='og:description'>
+<meta content='https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem' property='og:url'>
+<meta content='en_US' property='og:locale'>
+<meta content='https://rangeconverter.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0VmIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--88cc94aadd5b73ddfca54f9a1253b02f8f0c2e49/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQXJBRWFRSjJBZz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--60331e2903acf985c629c03b9a5b542e95e82cf5/poker-charts-9-max-100bb-no-limit-texas-holdem-social.png' property='og:image'>
+<meta content='2023-07-17T18:54:23Z' property='article:published_time'>
+<meta content='2026-11-20T14:52:07Z' property='article:modified_time'>
+<meta content='RangeConverter' property='article:author'>
+<meta content='summary_large_image' name='twitter:card'>
+<meta content='9-Max 100bb Cash Preflop Charts (GTO) | RangeConverter' name='twitter:title'>
+<meta content='Free 9-max 100bb cash preflop charts from RangeConverter&#39;s solver: opening ranges for every seat, plus 54 charts for facing a raise or a 3-bet. Free PDF.' name='twitter:description'>
+<meta content='https://rangeconverter.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0VmIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--88cc94aadd5b73ddfca54f9a1253b02f8f0c2e49/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQXJBRWFRSjJBZz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--60331e2903acf985c629c03b9a5b542e95e82cf5/poker-charts-9-max-100bb-no-limit-texas-holdem-social.png' name='twitter:image'>
+<script type='application/ld+json'>{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem#article","headline":"9-max 100bb cash preflop charts (GTO)","description":"Free 9-max 100bb cash preflop charts from RangeConverter's solver: opening ranges for every seat, plus 54 charts for facing a raise or a 3-bet. Free PDF.","datePublished":"2023-07-17T18:54:23Z","dateModified":"2026-11-20T14:52:07Z","inLanguage":"en","mainEntityOfPage":{"@type":"WebPage","@id":"https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem"},"author":{"@type":"Organization","name":"RangeConverter","url":"https://rangeconverter.com/","logo":{"@type":"ImageObject","url":"https://rangeconverter.com/assets/Logo-a34e29a7699cae789c898c363fd46302d462741fe5040c0825db18ff0c3e25cd.png"}},"publisher":{"@type":"Organization","name":"RangeConverter","url":"https://rangeconverter.com/","logo":{"@type":"ImageObject","url":"https://rangeconverter.com/assets/Logo-a34e29a7699cae789c898c363fd46302d462741fe5040c0825db18ff0c3e25cd.png"}},"image":"https://rangeconverter.com/rails/active_storage/representations/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBa0VmIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--88cc94aadd5b73ddfca54f9a1253b02f8f0c2e49/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdCem9MWm05eWJXRjBTU0lJY0c1bkJqb0dSVlE2RTNKbGMybDZaVjkwYjE5bWFXeHNXd2RwQXJBRWFRSjJBZz09IiwiZXhwIjpudWxsLCJwdXIiOiJ2YXJpYXRpb24ifX0=--60331e2903acf985c629c03b9a5b542e95e82cf5/poker-charts-9-max-100bb-no-limit-texas-holdem-social.png"},{"@type":"BreadcrumbList","@id":"https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem#breadcrumbs","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://rangeconverter.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://rangeconverter.com/blog"},{"@type":"ListItem","position":3,"name":"9-max 100bb cash preflop charts (GTO)","item":"https://rangeconverter.com/articles/poker-charts-9-max-100bb-no-limit-texas-holdem"}]}]}</script>
+
+<link rel="stylesheet" href="/assets/article-8969f70cd1a5c196d0f641533fc47630c22d45f292c4b177005ed159807ac844.css" />
+<script src="/assets/article_page-0c62d13b9a5889d3fca82feac4b22990301ed6ef8360e8e5b3d79296f26fc695.js" defer="defer"></script>
+<script src="/assets/article_buy_box-0a3d60143431d7e52b690080803c12afcfd829098e145ec127cc30bcfba3013a.js" defer="defer"></script>
+
+<link rel="stylesheet" href="/assets/homepage-d601fcb0ca62aa881ba7c54aa1f29eee9537587e109019a829ae50f413e6ce9f.css" data-turbo-track="reload" />
+<link rel="stylesheet" href="/assets/public_site-38c369a042c7fe1aa3b44d2f63e2b6e399e94a25748d6d9368564d473055123a.css" data-turbo-track="reload" />
+
+<script data-pw-auth='20934dbfc36da2874cb0c120117a4938' id='profitwell-js'>
+(function(i,s,o,g,r,a,m){i[o]=i[o]||function(){(i[o].q=i[o].q||[]).push(arguments)}; a=s.createElement(g);m=s.getElementsByTagName(g)[0];a.async=1;a.src=r+'?auth='+s.getElementById(o+'-js').getAttribute('data-pw-auth');m.parentNode.insertBefore(a,m);})(window,document,'profitwell','script','https://public.profitwell.com/js/profitwell.js');
+profitwell('start', { 'user_id': "" });
+</script>
+
+</head>
+<body class='overflow-x-hidden rc-homepage-body rc-public-page' data-public-page='articles-show'>
+<a class='rc-skip-link' href='#main-content'>Skip to content</a>
+<header class='rc-site-header'>
+<nav aria-label='RangeConverter' class='rc-nav rc-wrap'>
+<a class="rc-brand" href="/"><img alt="" width="32" height="32" src="/assets/twui/logo-a34e29a7699cae789c898c363fd46302d462741fe5040c0825db18ff0c3e25cd.png" />
+<span>RangeConverter</span>
+</a><div class='rc-desktop-nav'>
+<details class='rc-nav-menu'>
+<summary>Games</summary>
+<div class='rc-menu-links'>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">PLO, PLO5, PLO6</a>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">BigO</a>
+<a href="/games/short-deck-poker-range-viewer-and-gto-trainer">Short Deck</a>
+<a href="/games/texas-holdem-range-viewer-and-gto-trainer">Hold’em cash</a>
+<a href="/games/mtt-poker-range-viewer-and-gto-trainer">MTT</a>
+<a href="/games/spin-and-go-range-viewer-and-gto-trainer">Spins</a>
+
+</div>
+</details>
+<a href="/#trainer">GTO Trainer</a>
+<a href="/#plo-viewer">GTO Viewer</a>
+<a href="/api">API</a>
+<a data-plans-link="true" href="/#plans">Plans</a>
+<details class='rc-nav-menu'>
+<summary>Learn</summary>
+<div class='rc-menu-links'>
+<a href="/blog">Blog</a>
+<a href="/reports/free-poker-strategy-reports.html">Free strategy reports</a>
+<a href="/free-poker-charts">Free charts</a>
+<a target="_blank" rel="noopener" href="https://youtube.com/rangeconverter">Videos</a>
+<a href="/gto-preflop-ranges-for-piosolver-and-monkersolver">Downloads</a>
+
+</div>
+</details>
+</div>
+<div class='rc-nav-actions'>
+<div class='rc-desktop-locale'>
+<div aria-label='Language' class='rc-locale-links'>
+<form class="button_to" method="post" action="/set_locale"><button aria-current="true" aria-label="English" type="submit">EN</button><input type="hidden" name="authenticity_token" value="ElaROCQFvhN-8XrqWCdh1vHPvQ4pDEZPW8G1K8OM2j-NmZSWhF2KuKiOHH94KPJoERLCTw3EH_fqhCzy8Uz1Eg" autocomplete="off" /><input type="hidden" name="locale" value="en" autocomplete="off" /></form>
+<form class="button_to" method="post" action="/set_locale"><button aria-label="Português" type="submit">BR</button><input type="hidden" name="authenticity_token" value="TPyJqAhRPdVCVse3F5tsPA_juHwp8wI034HLJy5zHSbTM4wGqAkJfpQpoSI3lP-C7z7HPQ07W4xuxFL-HLMyCw" autocomplete="off" /><input type="hidden" name="locale" value="br" autocomplete="off" /></form>
+</div>
+
+</div>
+<a class="rc-nav-login" href="/users/sign_in">Log in</a>
+<a class="rc-button rc-button-outline rc-nav-signup" data-cta-location="header" href="/users/sign_up">Sign up free</a>
+<details class='rc-explore-menu'>
+<summary>Menu</summary>
+<div class='rc-menu-links'>
+<a class="rc-menu-signup" data-cta-location="menu" href="/users/sign_up">Sign up free</a>
+<span class='rc-menu-label'>Games</span>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">PLO, PLO5, PLO6</a>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">BigO</a>
+<a href="/games/short-deck-poker-range-viewer-and-gto-trainer">Short Deck</a>
+<a href="/games/texas-holdem-range-viewer-and-gto-trainer">Hold’em cash</a>
+<a href="/games/mtt-poker-range-viewer-and-gto-trainer">MTT</a>
+<a href="/games/spin-and-go-range-viewer-and-gto-trainer">Spins</a>
+
+<a href="/#trainer">GTO Trainer</a>
+<a href="/#plo-viewer">GTO Viewer</a>
+<a href="/api">API</a>
+<a data-plans-link="true" href="/#plans">Plans</a>
+<span class='rc-menu-label'>Learn</span>
+<a href="/blog">Blog</a>
+<a href="/reports/free-poker-strategy-reports.html">Free strategy reports</a>
+<a href="/free-poker-charts">Free charts</a>
+<a target="_blank" rel="noopener" href="https://youtube.com/rangeconverter">Videos</a>
+<a href="/gto-preflop-ranges-for-piosolver-and-monkersolver">Downloads</a>
+
+<a href="/my-lobby-gto-poker-solutions">Solutions library</a>
+<div aria-label='Language' class='rc-locale-links'>
+<form class="button_to" method="post" action="/set_locale"><button aria-current="true" aria-label="English" type="submit">EN</button><input type="hidden" name="authenticity_token" value="fW7AwZWFnqFpeOkz9ye0GT681xJg-cwF4oD-wjBxL1niocVvNd2qCr8Hj6bXKCen3mGoU0Qxlb1TxWcbArEAdA" autocomplete="off" /><input type="hidden" name="locale" value="en" autocomplete="off" /></form>
+<form class="button_to" method="post" action="/set_locale"><button aria-label="Português" type="submit">BR</button><input type="hidden" name="authenticity_token" value="HUlVS4-Rl0lIDAhkOEXE9l4g_JJrnJFZV-rnUBYO8WGChlDlL8mj4p5zbvEYSldIvv2D009UyOHmr36JJM7eTA" autocomplete="off" /><input type="hidden" name="locale" value="br" autocomplete="off" /></form>
+</div>
+
+</div>
+</details>
+</div>
+</nav>
+</header>
+
+<div class='content-height bg-deep-gray'>
+<main class='rc-public-content' id='main-content'>
+<div class='page-xl-paddings article-page py-10 bg-deep-gray'>
+<div class='lg:grid lg:grid-cols-5'>
+<aside class='hidden lg:block lg:col-start-1 lg:col-span-1 lg:pr-8 lg:self-start lg:sticky lg:top-8'>
+<nav aria-label='Contents' class='article-toc article-toc--sidebar' data-article-toc='sidebar'>
+<p class='article-toc__title'>Contents</p>
+<ol class='article-toc__list'>
+<li>
+<a class='article-toc__link' href='#9-max-opening-ranges-by-seat'>9-max opening ranges by seat</a>
+</li>
+<li>
+<a class='article-toc__link' href='#practise-preflop-in-the-trainer-free'>Practise preflop in the Trainer, free</a>
+</li>
+<li>
+<a class='article-toc__link' href='#54-charts-as-text'>54 charts as text</a>
+</li>
+<li>
+<a class='article-toc__link' href='#more-free-charts'>More free charts</a>
+</li>
+</ol>
+</nav>
+
+</aside>
+<div class='mx-auto w-full lg:w-auto lg:col-start-2 lg:col-span-3'>
+<h1 class='text-yellow-deep text-4xl font-bold text-left lg:text-5xl'>9-max 100bb cash preflop charts (GTO)</h1>
+<p class='article-byline mt-4 text-sm text-light-gray'>
+By RangeConverter
+· Updated <time datetime="2026-11-20">November 2026</time>
+</p>
+<article class='article-body prose prose-invert prose-lg max-w-none mt-10'><p><strong>9-max 100bb opening ranges for every seat, from UTG (raise 10.1% of hands) to the SB (raise 46.4%), plus 54 charts for facing a raise or a 3-bet.</strong> These ranges come from RangeConverter's solver, for 9-max No Limit Hold'em live cash games, 100 big blinds deep. They are free, and you can practise them in the GTO Trainer. Each hand is rounded to the nearest 50%: "half" means that action half the time.</p>
+<p><a href="https://rangeconverter.com/downloads/9-max-100bb-Poker-Charts-No-Limit-Texas-Holdem-Cash">Download the full chart set as a PDF</a> (free, no account).</p><nav aria-label="Contents" class="article-toc article-toc--inline lg:hidden" data-article-toc="inline">
+<p class="article-toc__title">Contents</p>
+<ol class="article-toc__list">
+<li>
+<a class="article-toc__link" href="#9-max-opening-ranges-by-seat">9-max opening ranges by seat</a>
+</li>
+<li>
+<a class="article-toc__link" href="#practise-preflop-in-the-trainer-free">Practise preflop in the Trainer, free</a>
+</li>
+<li>
+<a class="article-toc__link" href="#54-charts-as-text">54 charts as text</a>
+</li>
+<li>
+<a class="article-toc__link" href="#more-free-charts">More free charts</a>
+</li>
+</ol>
+</nav>
+
+<h2 id="9-max-opening-ranges-by-seat">9-max opening ranges by seat<a href="#9-max-opening-ranges-by-seat" aria-label="Link to heading '9-max opening ranges by seat'" data-heading-content="9-max opening ranges by seat" class="anchor"></a></h2>
+<h3 id="utg-opening-range">UTG opening range<a href="#utg-opening-range" aria-label="Link to heading 'UTG opening range'" data-heading-content="UTG opening range" class="anchor"></a></h3>
+<p>Fold 89.9%, raise to 3bb 10.1%.</p>
+<p><img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBcEFaIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--19cd1b8cf3ee5fcd35af4d00158d0a019c6d24e4/1-NLHE_9max_100bb-UTG_RFI.PNG" alt="9-max 100bb cash preflop chart: UTG, raise first in"></p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 99+; A8s+, A5s-A4s, KTs+, QJs, JTs; AQo+</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 88; A7s-A6s, K9s, K5s, QTs; KQo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="utg1-opening-range">UTG1 opening range<a href="#utg1-opening-range" aria-label="Link to heading 'UTG1 opening range'" data-heading-content="UTG1 opening range" class="anchor"></a></h3>
+<p>Fold 88.6%, raise to 3bb 11.4%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 88+; A8s+, A5s-A4s, KTs+, QTs+, JTs; AQo+</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 77; A7s-A6s, K9s, K5s; AJo, KQo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="mp-opening-range">MP opening range<a href="#mp-opening-range" aria-label="Link to heading 'MP opening range'" data-heading-content="MP opening range" class="anchor"></a></h3>
+<p>Fold 86.7%, raise to 3bb 13.3%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 88+; A4s+, K9s+, QTs+, JTs, T9s; AJo+, KQo</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 77-66; A3s, K5s, 76s; KJo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="lj-opening-range">LJ opening range<a href="#lj-opening-range" aria-label="Link to heading 'LJ opening range'" data-heading-content="LJ opening range" class="anchor"></a></h3>
+<p>Fold 84.2%, raise to 3bb 15.8%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 77+; A3s+, K8s+, QTs+, JTs, T9s; AJo+, KQo</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 66; K6s-K5s, Q9s, J9s, 76s; ATo, KJo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="hj-opening-range">HJ opening range<a href="#hj-opening-range" aria-label="Link to heading 'HJ opening range'" data-heading-content="HJ opening range" class="anchor"></a></h3>
+<p>Fold 80.2%, raise to 3bb 19.8%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 66+; A2s+, K6s+, Q9s+, J9s+, T9s; ATo+, KJo+, QJo</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 55; K5s, T8s, 76s, 54s; KTo, QTo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-opening-range">CO opening range<a href="#co-opening-range" aria-label="Link to heading 'CO opening range'" data-heading-content="CO opening range" class="anchor"></a></h3>
+<p>Fold 74.4%, raise to 3bb 25.6%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 55+; A2s+, K4s+, Q8s+, J8s+, T8s+, 98s; A9o+, KTo+, QTo+, JTo</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 44-33; Q7s-Q6s, 97s, 87s, 76s, 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-opening-range">BTN opening range<a href="#btn-opening-range" aria-label="Link to heading 'BTN opening range'" data-heading-content="BTN opening range" class="anchor"></a></h3>
+<p>Fold 59.5%, raise to 3bb 40.5%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 22+; A2s+, K2s+, Q3s+, J5s+, T6s+, 96s+, 86s+, 76s, 65s, 54s; A4o+, K9o+, Q9o+, J9o+, T9o</li>
+<li><strong>Half fold, half raise to 3bb:</strong> 75s; K8o, T8o</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-opening-range">SB opening range<a href="#sb-opening-range" aria-label="Link to heading 'SB opening range'" data-heading-content="SB opening range" class="anchor"></a></h3>
+<p>Fold 53.6%, raise to 3bb 46.4%.</p>
+<ul>
+<li><strong>Always raise to 3bb:</strong> 22+; A2s+, K2s+, Q2s+, J3s+, T5s+, 96s+, 85s+, 75s+, 64s+, 53s+; A4o+, K7o+, Q9o+, J9o+, T8o+, 98o</li>
+<li><strong>Half fold, half raise to 3bb:</strong> A3o, Q8o, J8o</li>
+<li>Every other hand folds.</li>
+</ul>
+<h2 id="practise-preflop-in-the-trainer-free">Practise preflop in the Trainer, free<a href="#practise-preflop-in-the-trainer-free" aria-label="Link to heading 'Practise preflop in the Trainer, free'" data-heading-content="Practise preflop in the Trainer, free" class="anchor"></a></h2>
+<figure class="article-image"><img src="/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaHBBaTRmIiwiZXhwIjpudWxsLCJwdXIiOiJibG9iX2lkIn19--c6f0f5b59ebcfdf7f976e8d440b947781ebb65da/nlhe-trainer-hand.webp" alt="A Hold'em hand in the RangeConverter GTO Trainer: 6-max at 40bb, UTG holds A♠ J♥ and has to choose between fold and raise to 2bb" loading="lazy" decoding="async"><figcaption>The GTO Trainer on the free 6-max 40bb sim: A<span class="article-suit article-suit--spades">♠︎</span> J<span class="article-suit article-suit--hearts">♥︎</span> under the gun, fold or raise to 2bb.</figcaption></figure>
+<div class="article-cta"><p>The GTO Trainer deals you preflop hands and marks every answer against the solver. The charts on this page round each hand to 50%. The 9-max 100bb sim behind them has every seat, every spot and the exact frequency for every hand, and it is in Reg at $49 a month. Want to try the Trainer first? A free account has a 6-max 40bb Hold'em sim to practise on. No card needed.</p><p><a href="/users/sign_up?gametype=cash">Practise preflop free in the Trainer</a></p></div>
+<div class="article-buy-box not-prose" data-buy-box="plans" data-game="cash"></div>
+<h2 id="54-charts-as-text">54 charts as text<a href="#54-charts-as-text" aria-label="Link to heading '54 charts as text'" data-heading-content="54 charts as text" class="anchor"></a></h2>
+<p><strong>Jump to a seat:</strong> <a href="#utg1-facing-a-raise-from-utg">UTG1</a> · <a href="#mp-facing-a-raise-from-utg">MP</a> · <a href="#lj-facing-a-raise-from-utg">LJ</a> · <a href="#hj-facing-a-raise-from-utg">HJ</a> · <a href="#co-facing-a-raise-from-utg">CO</a> · <a href="#btn-facing-a-raise-from-utg">BTN</a> · <a href="#sb-facing-a-raise-from-utg">SB</a></p>
+<h3 id="utg1-facing-a-raise-from-utg">UTG1 facing a raise from UTG<a href="#utg1-facing-a-raise-from-utg" aria-label="Link to heading 'UTG1 facing a raise from UTG'" data-heading-content="UTG1 facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 94.8%, call 1.4%, raise to 10bb 3.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs KQs AKo</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ AQs</li>
+<li><strong>Half fold, half raise to 10bb:</strong> AJs ATs A5s A4s KJs KTs</li>
+<li><strong>Half fold, half call:</strong> JJ</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="mp-facing-a-raise-from-utg">MP facing a raise from UTG<a href="#mp-facing-a-raise-from-utg" aria-label="Link to heading 'MP facing a raise from UTG'" data-heading-content="MP facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 94.3%, call 1.9%, raise to 10bb 3.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs KQs AKo</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ AQs AJs</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A5s A4s KJs KTs</li>
+<li><strong>Half fold, half call:</strong> JJ TT</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="mp-facing-a-raise-from-utg1">MP facing a raise from UTG1<a href="#mp-facing-a-raise-from-utg1" aria-label="Link to heading 'MP facing a raise from UTG1'" data-heading-content="MP facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 93.7%, call 2.1%, raise to 10bb 4.3%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A5s KQs KTs AKo</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ AQs AJs</li>
+<li><strong>Half fold, half raise to 10bb:</strong> ATs A4s KJs K6s</li>
+<li><strong>Half fold, half call:</strong> TT 99</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="lj-facing-a-raise-from-utg">LJ facing a raise from UTG<a href="#lj-facing-a-raise-from-utg" aria-label="Link to heading 'LJ facing a raise from UTG'" data-heading-content="LJ facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 93.6%, call 2.6%, raise to 10bb 3.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs KQs</li>
+<li><strong>Always call:</strong> AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ AJs A5s KJs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A4s KTs</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 ATs</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="lj-facing-a-raise-from-utg1">LJ facing a raise from UTG1<a href="#lj-facing-a-raise-from-utg1" aria-label="Link to heading 'LJ facing a raise from UTG1'" data-heading-content="LJ facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 93.0%, call 2.7%, raise to 10bb 4.3%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A4s KJs KTs</li>
+<li><strong>Always call:</strong> AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ AJs ATs A5s KQs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K6s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="lj-facing-a-raise-from-mp">LJ facing a raise from MP<a href="#lj-facing-a-raise-from-mp" aria-label="Link to heading 'LJ facing a raise from MP'" data-heading-content="LJ facing a raise from MP" class="anchor"></a></h3>
+<p>Fold 92.5%, call 2.8%, raise to 10bb 4.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A4s KJs KTs</li>
+<li><strong>Always call:</strong> AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT AJs ATs A5s KQs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K5s AQo</li>
+<li><strong>Half fold, half call:</strong> 99 88</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="hj-facing-a-raise-from-utg">HJ facing a raise from UTG<a href="#hj-facing-a-raise-from-utg" aria-label="Link to heading 'HJ facing a raise from UTG'" data-heading-content="HJ facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 92.6%, call 3.5%, raise to 10bb 3.9%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> JJ AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ AJs ATs A5s A4s KQs KJs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K6s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 JTs 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="hj-facing-a-raise-from-utg1">HJ facing a raise from UTG1<a href="#hj-facing-a-raise-from-utg1" aria-label="Link to heading 'HJ facing a raise from UTG1'" data-heading-content="HJ facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 92.0%, call 3.6%, raise to 10bb 4.4%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A4s KJs</li>
+<li><strong>Always call:</strong> AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT AJs ATs A5s KQs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K6s AQo</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 JTs 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="hj-facing-a-raise-from-mp">HJ facing a raise from MP<a href="#hj-facing-a-raise-from-mp" aria-label="Link to heading 'HJ facing a raise from MP'" data-heading-content="HJ facing a raise from MP" class="anchor"></a></h3>
+<p>Fold 91.5%, call 3.7%, raise to 10bb 4.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A4s KJs</li>
+<li><strong>Always call:</strong> AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT AJs ATs A5s KQs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K6s K5s 65s AQo</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 JTs 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="hj-facing-a-raise-from-lj">HJ facing a raise from LJ<a href="#hj-facing-a-raise-from-lj" aria-label="Link to heading 'HJ facing a raise from LJ'" data-heading-content="HJ facing a raise from LJ" class="anchor"></a></h3>
+<p>Fold 90.9%, call 3.3%, raise to 10bb 5.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A4s KJs KTs AQo</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT 99 AQs AJs ATs A5s KQs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A8s K9s K5s 65s</li>
+<li><strong>Half fold, half call:</strong> 88 77 JTs</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-facing-a-raise-from-utg">CO facing a raise from UTG<a href="#co-facing-a-raise-from-utg" aria-label="Link to heading 'CO facing a raise from UTG'" data-heading-content="CO facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 91.2%, call 5.0%, raise to 10bb 3.9%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> QQ JJ TT AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> AJs ATs A5s A4s KQs KJs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A3s K6s</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 66 QJs JTs 65s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-facing-a-raise-from-utg1">CO facing a raise from UTG1<a href="#co-facing-a-raise-from-utg1" aria-label="Link to heading 'CO facing a raise from UTG1'" data-heading-content="CO facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 90.7%, call 5.0%, raise to 10bb 4.4%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> TT 99 AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ AJs ATs A5s A4s KQs KJs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A3s K6s K5s AQo</li>
+<li><strong>Half fold, half call:</strong> 88 77 66 QJs JTs 65s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-facing-a-raise-from-mp">CO facing a raise from MP<a href="#co-facing-a-raise-from-mp" aria-label="Link to heading 'CO facing a raise from MP'" data-heading-content="CO facing a raise from MP" class="anchor"></a></h3>
+<p>Fold 89.8%, call 5.3%, raise to 10bb 4.9%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs KJs</li>
+<li><strong>Always call:</strong> 99 AQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT 88 AJs ATs A5s A4s KQs KTs 65s AKo AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A8s A3s K9s K6s K5s</li>
+<li><strong>Half fold, half call:</strong> 77 66 55 QJs QTs JTs 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-facing-a-raise-from-lj">CO facing a raise from LJ<a href="#co-facing-a-raise-from-lj" aria-label="Link to heading 'CO facing a raise from LJ'" data-heading-content="CO facing a raise from LJ" class="anchor"></a></h3>
+<p>Fold 89.2%, call 5.1%, raise to 10bb 5.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> 99 KQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT 88 AQs AJs ATs A5s A4s KJs KTs QJs AKo AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A8s K9s K6s K5s KQo</li>
+<li><strong>Half fold, half call:</strong> 77 66 A9s QTs JTs 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="co-facing-a-raise-from-hj">CO facing a raise from HJ<a href="#co-facing-a-raise-from-hj" aria-label="Link to heading 'CO facing a raise from HJ'" data-heading-content="CO facing a raise from HJ" class="anchor"></a></h3>
+<p>Fold 88.4%, call 4.8%, raise to 10bb 6.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs A8s AKo</li>
+<li><strong>Always call:</strong> AJs KQs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT 99 88 AQs ATs A9s A5s A4s KJs KTs QJs QTs JTs AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A7s K9s K5s AJo KQo</li>
+<li><strong>Half fold, half call:</strong> 77 66 55 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-utg">BTN facing a raise from UTG<a href="#btn-facing-a-raise-from-utg" aria-label="Link to heading 'BTN facing a raise from UTG'" data-heading-content="BTN facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 89.3%, call 7.0%, raise to 10bb 3.7%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> QQ JJ TT 99 88 AQs AJs ATs QJs JTs 54s</li>
+<li><strong>Half call, half raise to 10bb:</strong> A5s A4s A3s KQs KJs KTs AKo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K6s AQo</li>
+<li><strong>Half fold, half call:</strong> 77 66 55 44 33 22 A8s QTs T9s 76s 65s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-utg1">BTN facing a raise from UTG1<a href="#btn-facing-a-raise-from-utg1" aria-label="Link to heading 'BTN facing a raise from UTG1'" data-heading-content="BTN facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 88.6%, call 7.0%, raise to 10bb 4.4%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> JJ TT 99 88 AQs AJs ATs JTs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ A5s A4s KQs KJs KTs QJs AKo AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A3s K9s K6s K5s</li>
+<li><strong>Half fold, half call:</strong> 77 66 55 44 33 22 A9s A8s QTs T9s 76s 65s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-mp">BTN facing a raise from MP<a href="#btn-facing-a-raise-from-mp" aria-label="Link to heading 'BTN facing a raise from MP'" data-heading-content="BTN facing a raise from MP" class="anchor"></a></h3>
+<p>Fold 87.4%, call 7.7%, raise to 10bb 4.9%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> JJ TT 99 88 77 KQs QTs JTs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ AQs AJs ATs A8s A5s A4s A3s KJs KTs QJs 65s AKo AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K9s K6s K5s</li>
+<li><strong>Half fold, half call:</strong> 66 55 44 33 22 A9s T9s 76s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-lj">BTN facing a raise from LJ<a href="#btn-facing-a-raise-from-lj" aria-label="Link to heading 'BTN facing a raise from LJ'" data-heading-content="BTN facing a raise from LJ" class="anchor"></a></h3>
+<p>Fold 86.6%, call 7.8%, raise to 10bb 5.7%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> TT 99 88 77 AJs KQs JTs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ AQs ATs A9s A8s A5s A4s A3s KJs KTs QJs QTs T9s 65s AKo AQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A7s K9s K8s K5s AJo KQo</li>
+<li><strong>Half fold, half call:</strong> 66 55 44 33 22 76s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-hj">BTN facing a raise from HJ<a href="#btn-facing-a-raise-from-hj" aria-label="Link to heading 'BTN facing a raise from HJ'" data-heading-content="BTN facing a raise from HJ" class="anchor"></a></h3>
+<p>Fold 85.0%, call 8.2%, raise to 10bb 6.8%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK AKs AKo</li>
+<li><strong>Always call:</strong> 99 88 77 66 AJs KQs KTs JTs</li>
+<li><strong>Half call, half raise to 10bb:</strong> QQ JJ TT AQs ATs A9s A8s A7s A5s A4s A3s KJs K9s QJs QTs T9s AQo AJo KQo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> A6s K8s K5s</li>
+<li><strong>Half fold, half call:</strong> 55 44 33 22 65s 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="btn-facing-a-raise-from-co">BTN facing a raise from CO<a href="#btn-facing-a-raise-from-co" aria-label="Link to heading 'BTN facing a raise from CO'" data-heading-content="BTN facing a raise from CO" class="anchor"></a></h3>
+<p>Fold 83.2%, call 7.8%, raise to 10bb 9.0%.</p>
+<ul>
+<li><strong>Always raise to 10bb:</strong> AA KK QQ AKs AQs A6s Q9s AKo</li>
+<li><strong>Always call:</strong> 88 77 66 AJs ATs KQs QJs</li>
+<li><strong>Half call, half raise to 10bb:</strong> JJ TT 99 A9s A8s A7s A5s A4s A3s KJs KTs K9s QTs JTs T9s AQo AJo KQo KJo</li>
+<li><strong>Half fold, half raise to 10bb:</strong> K8s J9s ATo</li>
+<li><strong>Half fold, half call:</strong> 55 44 33 22 54s</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-utg">SB facing a raise from UTG<a href="#sb-facing-a-raise-from-utg" aria-label="Link to heading 'SB facing a raise from UTG'" data-heading-content="SB facing a raise from UTG" class="anchor"></a></h3>
+<p>Fold 94.3%, call 1.7%, raise to 12bb 4.0%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK AKs KQs AKo</li>
+<li><strong>Half call, half raise to 12bb:</strong> QQ JJ AQs AJs</li>
+<li><strong>Half fold, half raise to 12bb:</strong> A5s A4s KJs KTs</li>
+<li><strong>Half fold, half call:</strong> TT</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-utg1">SB facing a raise from UTG1<a href="#sb-facing-a-raise-from-utg1" aria-label="Link to heading 'SB facing a raise from UTG1'" data-heading-content="SB facing a raise from UTG1" class="anchor"></a></h3>
+<p>Fold 94.0%, call 1.6%, raise to 12bb 4.4%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ AKs KQs AKo</li>
+<li><strong>Half call, half raise to 12bb:</strong> JJ AQs AJs</li>
+<li><strong>Half fold, half raise to 12bb:</strong> ATs A5s A4s KJs KTs</li>
+<li><strong>Half fold, half call:</strong> TT</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-mp">SB facing a raise from MP<a href="#sb-facing-a-raise-from-mp" aria-label="Link to heading 'SB facing a raise from MP'" data-heading-content="SB facing a raise from MP" class="anchor"></a></h3>
+<p>Fold 92.7%, call 2.3%, raise to 12bb 5.0%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ AKs A5s KQs KJs AKo</li>
+<li><strong>Half call, half raise to 12bb:</strong> JJ TT AQs AJs ATs</li>
+<li><strong>Half fold, half raise to 12bb:</strong> A4s KTs QJs</li>
+<li><strong>Half fold, half call:</strong> 99 88</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-lj">SB facing a raise from LJ<a href="#sb-facing-a-raise-from-lj" aria-label="Link to heading 'SB facing a raise from LJ'" data-heading-content="SB facing a raise from LJ" class="anchor"></a></h3>
+<p>Fold 92.1%, call 1.8%, raise to 12bb 6.2%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ AKs AQs A5s KQs KJs KTs QJs AKo</li>
+<li><strong>Half call, half raise to 12bb:</strong> JJ TT 99 AJs ATs</li>
+<li><strong>Half fold, half raise to 12bb:</strong> A4s AQo</li>
+<li><strong>Half fold, half call:</strong> 88</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-hj">SB facing a raise from HJ<a href="#sb-facing-a-raise-from-hj" aria-label="Link to heading 'SB facing a raise from HJ'" data-heading-content="SB facing a raise from HJ" class="anchor"></a></h3>
+<p>Fold 91.4%, call 0.8%, raise to 12bb 7.8%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ JJ TT 99 AKs AQs AJs ATs A5s KQs KJs KTs QJs AKo AQo</li>
+<li><strong>Half fold, half raise to 12bb:</strong> 88 A4s QTs JTs</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-co">SB facing a raise from CO<a href="#sb-facing-a-raise-from-co" aria-label="Link to heading 'SB facing a raise from CO'" data-heading-content="SB facing a raise from CO" class="anchor"></a></h3>
+<p>Fold 89.7%, call 0.6%, raise to 12bb 9.7%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ JJ TT 99 AKs AQs AJs ATs A9s A5s KQs KJs KTs QJs QTs JTs AKo AQo</li>
+<li><strong>Half fold, half raise to 12bb:</strong> 88 K9s AJo KQo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="sb-facing-a-raise-from-btn">SB facing a raise from BTN<a href="#sb-facing-a-raise-from-btn" aria-label="Link to heading 'SB facing a raise from BTN'" data-heading-content="SB facing a raise from BTN" class="anchor"></a></h3>
+<p>Fold 85.5%, call 1.3%, raise to 12bb 13.3%.</p>
+<ul>
+<li><strong>Always raise to 12bb:</strong> AA KK QQ JJ TT 99 88 77 AKs AQs AJs ATs A9s A8s A7s A5s KQs KJs KTs K9s QJs QTs JTs J9s T9s T8s AKo AQo AJo KQo</li>
+<li><strong>Half fold, half raise to 12bb:</strong> 66 A4s Q9s ATo KJo</li>
+<li>Every other hand folds.</li>
+</ul>
+<h3 id="utg1-facing-a-3-bet-from-mp">UTG1 facing a 3-bet from MP<a href="#utg1-facing-a-3-bet-from-mp" aria-label="Link to heading 'UTG1 facing a 3-bet from MP'" data-heading-content="UTG1 facing a 3-bet from MP" class="anchor"></a></h3>
+<p>Fold 61.5%, call 19.0%, raise to 26bb 18.4%, all-in 1.1%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA KK</li>
+<li><strong>Always call:</strong> QQ 66* 55* 44* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AKs A5s AKo</li>
+<li><strong>Half fold, half call:</strong> JJ 77* AJs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="utg1-facing-a-3-bet-from-hj">UTG1 facing a 3-bet from HJ<a href="#utg1-facing-a-3-bet-from-hj" aria-label="Link to heading 'UTG1 facing a 3-bet from HJ'" data-heading-content="UTG1 facing a 3-bet from HJ" class="anchor"></a></h3>
+<p>Fold 56.7%, call 23.8%, raise to 26bb 18.0%, all-in 1.6%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> QQ 77* 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> A5s AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s KQs</li>
+<li><strong>Half fold, half call:</strong> JJ TT AJs ATs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="utg1-facing-a-3-bet-from-co">UTG1 facing a 3-bet from CO<a href="#utg1-facing-a-3-bet-from-co" aria-label="Link to heading 'UTG1 facing a 3-bet from CO'" data-heading-content="UTG1 facing a 3-bet from CO" class="anchor"></a></h3>
+<p>Fold 54.3%, call 26.2%, raise to 26bb 18.0%, all-in 1.5%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> QQ 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s KQs</li>
+<li><strong>Half fold, half call:</strong> JJ TT 88 77* AJs ATs A5s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="utg1-facing-a-3-bet-from-btn">UTG1 facing a 3-bet from BTN<a href="#utg1-facing-a-3-bet-from-btn" aria-label="Link to heading 'UTG1 facing a 3-bet from BTN'" data-heading-content="UTG1 facing a 3-bet from BTN" class="anchor"></a></h3>
+<p>Fold 52.4%, call 28.0%, raise to 26bb 19.0%, all-in 0.6%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA KK AKs</li>
+<li><strong>Always call:</strong> QQ 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs AKo</li>
+<li><strong>Half fold, half call:</strong> JJ TT 99 88 77* ATs A5s KJs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="utg1-facing-a-3-bet-from-bb">UTG1 facing a 3-bet from BB<a href="#utg1-facing-a-3-bet-from-bb" aria-label="Link to heading 'UTG1 facing a 3-bet from BB'" data-heading-content="UTG1 facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 55.4%, call 34.2%, raise to 28bb 10.5%.</p>
+<ul>
+<li><strong>Always raise to 28bb:</strong> AA</li>
+<li><strong>Always call:</strong> QQ 66* 44* AQs T9s* 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 28bb:</strong> KK AKs AKo</li>
+<li><strong>Half fold, half call:</strong> JJ TT 99 88 77* 55* AJs ATs A5s KQs JTs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-lj">MP facing a 3-bet from LJ<a href="#mp-facing-a-3-bet-from-lj" aria-label="Link to heading 'MP facing a 3-bet from LJ'" data-heading-content="MP facing a 3-bet from LJ" class="anchor"></a></h3>
+<p>Fold 58.9%, call 22.5%, raise to 26bb 13.3%, all-in 5.4%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA</li>
+<li><strong>Always call:</strong> QQ 66* 55* 44* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK AKs</li>
+<li><strong>Half call, half raise to 26bb:</strong> A5s KQs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s</li>
+<li><strong>Half fold, half call:</strong> JJ TT 88 77* AJs ATs KJs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-hj">MP facing a 3-bet from HJ<a href="#mp-facing-a-3-bet-from-hj" aria-label="Link to heading 'MP facing a 3-bet from HJ'" data-heading-content="MP facing a 3-bet from HJ" class="anchor"></a></h3>
+<p>Fold 56.8%, call 24.5%, raise to 26bb 13.8%, all-in 5.0%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs A5s KQs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77* ATs KJs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-co">MP facing a 3-bet from CO<a href="#mp-facing-a-3-bet-from-co" aria-label="Link to heading 'MP facing a 3-bet from CO'" data-heading-content="MP facing a 3-bet from CO" class="anchor"></a></h3>
+<p>Fold 54.4%, call 26.4%, raise to 26bb 14.9%, all-in 4.4%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs A5s KQs KJs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77* ATs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-btn">MP facing a 3-bet from BTN<a href="#mp-facing-a-3-bet-from-btn" aria-label="Link to heading 'MP facing a 3-bet from BTN'" data-heading-content="MP facing a 3-bet from BTN" class="anchor"></a></h3>
+<p>Fold 51.9%, call 28.9%, raise to 26bb 15.9%, all-in 3.3%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs ATs KJs KTs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77* A5s KQs JTs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-sb">MP facing a 3-bet from SB<a href="#mp-facing-a-3-bet-from-sb" aria-label="Link to heading 'MP facing a 3-bet from SB'" data-heading-content="MP facing a 3-bet from SB" class="anchor"></a></h3>
+<p>Fold 54.2%, call 34.1%, raise to 26bb 7.6%, all-in 4.1%.</p>
+<ul>
+<li><strong>Always call:</strong> QQ JJ 66* 44* AQs AJs KQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AA AKs A5s A4s</li>
+<li><strong>Half call, half all-in:</strong> KK AKo</li>
+<li><strong>Half fold, half call:</strong> TT 88 77* 55* ATs KJs QJs JTs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="mp-facing-a-3-bet-from-bb">MP facing a 3-bet from BB<a href="#mp-facing-a-3-bet-from-bb" aria-label="Link to heading 'MP facing a 3-bet from BB'" data-heading-content="MP facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 54.8%, call 36.1%, raise to 28bb 7.7%, all-in 1.4%.</p>
+<ul>
+<li><strong>Always call:</strong> KK QQ 44* AQs AJs ATs KQs 87s* 76s* 65s* 54s* AKo</li>
+<li><strong>Half call, half raise to 28bb:</strong> AA AKs</li>
+<li><strong>Half fold, half call:</strong> JJ TT 99 88 77* 66* 55* A5s JTs T9s*</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="lj-facing-a-3-bet-from-hj">LJ facing a 3-bet from HJ<a href="#lj-facing-a-3-bet-from-hj" aria-label="Link to heading 'LJ facing a 3-bet from HJ'" data-heading-content="LJ facing a 3-bet from HJ" class="anchor"></a></h3>
+<p>Fold 58.0%, call 23.1%, raise to 26bb 13.1%, all-in 5.8%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ 55* 44* 33* 22* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> JJ AJs A5s KQs KJs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> K6s*</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 66* ATs T9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="lj-facing-a-3-bet-from-co">LJ facing a 3-bet from CO<a href="#lj-facing-a-3-bet-from-co" aria-label="Link to heading 'LJ facing a 3-bet from CO'" data-heading-content="LJ facing a 3-bet from CO" class="anchor"></a></h3>
+<p>Fold 55.6%, call 25.1%, raise to 26bb 14.3%, all-in 5.0%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ JJ 55* 44* 33* AQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs ATs A5s KQs KJs KTs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> K6s*</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 66* JTs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="lj-facing-a-3-bet-from-btn">LJ facing a 3-bet from BTN<a href="#lj-facing-a-3-bet-from-btn" aria-label="Link to heading 'LJ facing a 3-bet from BTN'" data-heading-content="LJ facing a 3-bet from BTN" class="anchor"></a></h3>
+<p>Fold 52.6%, call 28.1%, raise to 26bb 15.1%, all-in 4.2%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> QQ JJ 55* 44* 33* 22* AQs KQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> AJs ATs A5s KJs KTs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> A4s</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 66* A9s JTs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="lj-facing-a-3-bet-from-sb">LJ facing a 3-bet from SB<a href="#lj-facing-a-3-bet-from-sb" aria-label="Link to heading 'LJ facing a 3-bet from SB'" data-heading-content="LJ facing a 3-bet from SB" class="anchor"></a></h3>
+<p>Fold 53.5%, call 35.3%, raise to 26bb 6.9%, all-in 4.3%.</p>
+<ul>
+<li><strong>Always call:</strong> QQ JJ 44* 33* AQs AJs A5s KQs KJs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AA AKs A4s</li>
+<li><strong>Half call, half all-in:</strong> KK AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> K7s* K6s*</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 66* 55* ATs KTs QJs JTs T9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="lj-facing-a-3-bet-from-bb">LJ facing a 3-bet from BB<a href="#lj-facing-a-3-bet-from-bb" aria-label="Link to heading 'LJ facing a 3-bet from BB'" data-heading-content="LJ facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 55.2%, call 35.5%, raise to 28bb 5.2%, all-in 4.1%.</p>
+<ul>
+<li><strong>Always call:</strong> QQ JJ 44* 33* 22* AQs AJs ATs A5s KQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 28bb:</strong> AA AKs</li>
+<li><strong>Half call, half all-in:</strong> KK AKo</li>
+<li><strong>Half fold, half call:</strong> TT 99 88 77 66* 55* A8s A4s KJs KTs QJs QTs JTs T9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="hj-facing-a-3-bet-from-co">HJ facing a 3-bet from CO<a href="#hj-facing-a-3-bet-from-co" aria-label="Link to heading 'HJ facing a 3-bet from CO'" data-heading-content="HJ facing a 3-bet from CO" class="anchor"></a></h3>
+<p>Fold 57.5%, call 24.4%, raise to 26bb 14.7%, all-in 3.4%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs</li>
+<li><strong>Always call:</strong> JJ TT 44* 33* 22* AQs ATs KQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK</li>
+<li><strong>Half call, half raise to 26bb:</strong> QQ AJs A5s KJs KTs</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> K6s* AQo</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 66 55* A9s JTs</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="hj-facing-a-3-bet-from-btn">HJ facing a 3-bet from BTN<a href="#hj-facing-a-3-bet-from-btn" aria-label="Link to heading 'HJ facing a 3-bet from BTN'" data-heading-content="HJ facing a 3-bet from BTN" class="anchor"></a></h3>
+<p>Fold 53.5%, call 28.1%, raise to 26bb 15.6%, all-in 2.9%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA AKs KJs</li>
+<li><strong>Always call:</strong> JJ TT 99 55* 44* 33* 22* AQs AJs KQs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> KK AKo</li>
+<li><strong>Half call, half raise to 26bb:</strong> QQ ATs A5s KTs AQo</li>
+<li><strong>Half fold, half raise to 26bb:</strong> K6s*</li>
+<li><strong>Half fold, half call:</strong> 88 77 66 A9s A4s QTs JTs T9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="hj-facing-a-3-bet-from-sb">HJ facing a 3-bet from SB<a href="#hj-facing-a-3-bet-from-sb" aria-label="Link to heading 'HJ facing a 3-bet from SB'" data-heading-content="HJ facing a 3-bet from SB" class="anchor"></a></h3>
+<p>Fold 52.5%, call 37.5%, raise to 26bb 6.9%, all-in 3.1%.</p>
+<ul>
+<li><strong>Always call:</strong> QQ JJ TT 44* 33* 22* AQs AJs ATs A5s KQs KJs KTs QJs JTs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 26bb:</strong> AA AKs A4s K6s*</li>
+<li><strong>Half call, half all-in:</strong> KK AKo</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 66 55* QTs T9s 98s* AQo</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="hj-facing-a-3-bet-from-bb">HJ facing a 3-bet from BB<a href="#hj-facing-a-3-bet-from-bb" aria-label="Link to heading 'HJ facing a 3-bet from BB'" data-heading-content="HJ facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 54.2%, call 36.8%, raise to 28bb 5.1%, all-in 4.0%.</p>
+<ul>
+<li><strong>Always call:</strong> QQ JJ TT 33* 22* AKs AQs AJs ATs A5s A4s KQs KJs KTs QJs 87s* 76s* 65s* 54s*</li>
+<li><strong>Half call, half raise to 28bb:</strong> AA</li>
+<li><strong>Half call, half all-in:</strong> KK AKo</li>
+<li><strong>Half fold, half call:</strong> 99 88 77 66 55* 44* A8s QTs JTs T9s 98s* AQo</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="co-facing-a-3-bet-from-btn">CO facing a 3-bet from BTN<a href="#co-facing-a-3-bet-from-btn" aria-label="Link to heading 'CO facing a 3-bet from BTN'" data-heading-content="CO facing a 3-bet from BTN" class="anchor"></a></h3>
+<p>Fold 54.2%, call 27.2%, raise to 26bb 16.8%, all-in 1.9%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AA KK QQ AKs</li>
+<li><strong>Always call:</strong> 99 88 77 66 44* 33* 22* AQs AJs KQs QTs JTs 76s* 65s* 54s*</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> AKo</li>
+<li><strong>Half call, half raise to 26bb:</strong> TT ATs A8s A5s A4s KJs KTs K9s QJs AQo</li>
+<li><strong>Half call, half all-in:</strong> JJ</li>
+<li><strong>Half fold, half call:</strong> 55 A9s T9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="co-facing-a-3-bet-from-sb">CO facing a 3-bet from SB<a href="#co-facing-a-3-bet-from-sb" aria-label="Link to heading 'CO facing a 3-bet from SB'" data-heading-content="CO facing a 3-bet from SB" class="anchor"></a></h3>
+<p>Fold 52.8%, call 37.2%, raise to 26bb 8.8%, all-in 1.2%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> AKs</li>
+<li><strong>Always call:</strong> QQ TT 99 88 33* 22* AQs AJs ATs A5s A4s KQs KJs KTs QJs QTs JTs T9s 87s* 76s* 65s* 54s* AKo AQo</li>
+<li><strong>Half call, half raise to 26bb:</strong> AA KK JJ K6s</li>
+<li><strong>Half fold, half call:</strong> 77 66 55 44* A9s J9s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="co-facing-a-3-bet-from-bb">CO facing a 3-bet from BB<a href="#co-facing-a-3-bet-from-bb" aria-label="Link to heading 'CO facing a 3-bet from BB'" data-heading-content="CO facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 55.7%, call 34.4%, raise to 28bb 7.8%, all-in 2.1%.</p>
+<ul>
+<li><strong>Always call:</strong> JJ TT 99 AQs AJs ATs A5s A4s KQs KJs KTs QJs QTs JTs 65s* 54s*</li>
+<li><strong>Half call, half raise to 28bb:</strong> AA KK QQ AKs A8s AQo</li>
+<li><strong>Half call, half all-in:</strong> AKo</li>
+<li><strong>Half fold, half raise to 28bb:</strong> K5s</li>
+<li><strong>Half fold, half call:</strong> 88 77 66 33* 22* A9s A7s K9s K6s T9s 87s* 76s* KQo</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="btn-facing-a-3-bet-from-sb">BTN facing a 3-bet from SB<a href="#btn-facing-a-3-bet-from-sb" aria-label="Link to heading 'BTN facing a 3-bet from SB'" data-heading-content="BTN facing a 3-bet from SB" class="anchor"></a></h3>
+<p>Fold 51.6%, call 39.1%, raise to 26bb 6.9%, all-in 2.5%.</p>
+<ul>
+<li><strong>Always raise to 26bb:</strong> KK AKs</li>
+<li><strong>Always call:</strong> 99 88 77 66 55 44 33 22* AQs AJs ATs A9s A8s A7s A3s KQs KJs KTs K9s K6s QJs QTs Q9s JTs J9s T9s T8s 98s 87s 76s 65s 54s AQo AJo KQo</li>
+<li><strong>Half raise to 26bb, half all-in:</strong> AKo</li>
+<li><strong>Half call, half raise to 26bb:</strong> AA QQ TT</li>
+<li><strong>Half call, half all-in:</strong> JJ A5s A4s</li>
+<li><strong>Half fold, half raise to 26bb:</strong> ATo</li>
+<li><strong>Half fold, half call:</strong> A6s K8s J8s KJo</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="btn-facing-a-3-bet-from-bb">BTN facing a 3-bet from BB<a href="#btn-facing-a-3-bet-from-bb" aria-label="Link to heading 'BTN facing a 3-bet from BB'" data-heading-content="BTN facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 55.7%, call 34.6%, raise to 28bb 7.2%, all-in 2.5%.</p>
+<ul>
+<li><strong>Always raise to 28bb:</strong> KK AKs</li>
+<li><strong>Always call:</strong> TT 99 88 77 66 AQs AJs ATs A9s A8s A7s A6s A5s A4s KQs KJs KTs K9s K6s QJs QTs Q9s JTs J9s T9s T8s 76s 54s AQo KQo</li>
+<li><strong>Half raise to 28bb, half all-in:</strong> AKo</li>
+<li><strong>Half call, half raise to 28bb:</strong> AA QQ AJo</li>
+<li><strong>Half call, half all-in:</strong> JJ A3s</li>
+<li><strong>Half fold, half call:</strong> 55 44 33 A2s K8s 98s 87s 65s KJo</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<h3 id="sb-facing-a-3-bet-from-bb">SB facing a 3-bet from BB<a href="#sb-facing-a-3-bet-from-bb" aria-label="Link to heading 'SB facing a 3-bet from BB'" data-heading-content="SB facing a 3-bet from BB" class="anchor"></a></h3>
+<p>Fold 65.7%, call 20.1%, raise to 28bb 13.5%, all-in 0.7%.</p>
+<ul>
+<li><strong>Always raise to 28bb:</strong> AA KK QQ JJ AKs AQs AKo AJo</li>
+<li><strong>Always call:</strong> 99 88 77 AJs ATs A9s A8s A7s A6s A5s A4s KQs KJs KTs K8s QJs QTs Q9s JTs J9s T9s</li>
+<li><strong>Half call, half raise to 28bb:</strong> TT A3s K9s KQo</li>
+<li><strong>Half call, half all-in:</strong> AQo</li>
+<li><strong>Half fold, half raise to 28bb:</strong> K5s ATo</li>
+<li><strong>Half fold, half call:</strong> 66 55 K7s K6s T8s</li>
+<li>Every other hand folds or is not in the range here.</li>
+</ul>
+<p>More spots are in the PDF only.</p>
+<p><span>*</span> A hand that reaches this spot only part of the time.</p>
+<p>These charts come from RangeConverter's Hold'em sims. For every sim, site and stake we cover, see the <a href="/articles/nlhe-cash-solver">Hold'em cash solver page</a>.</p>
+<h2 id="more-free-charts">More free charts<a href="#more-free-charts" aria-label="Link to heading 'More free charts'" data-heading-content="More free charts" class="anchor"></a></h2>
+<p><strong>Cash</strong></p>
+<ul>
+<li><a href="/articles/poker-charts-6-max-40bb-no-limit-texas-holdem">6-max 40bb cash</a></li>
+<li><a href="/articles/poker-charts-6-max-100bb-no-limit-texas-holdem">6-max 100bb cash</a></li>
+<li><a href="/articles/poker-charts-6-max-200bb-no-limit-texas-holdem">6-max 200bb cash</a></li>
+<li><a href="/articles/poker-charts-8-max-straddle-200bb-no-limit-texas-holdem">8-max straddle cash</a></li>
+<li><a href="/articles/poker-charts-heads-up-100bb-500z-no-limit-texas-holdem">Heads-up 100bb cash (PokerStars)</a></li>
+<li><a href="/articles/poker-charts-heads-up-100bb-ggpoker-no-limit-texas-holdem">Heads-up 100bb cash (GGPoker)</a></li>
+<li><a href="/articles/preflop-charts-6-max-100bb-small-stakes-no-limit-texas-holdem">6-max 100bb cash, small stakes (100z)</a></li>
+</ul>
+<p><strong>Tournament</strong></p>
+<ul>
+<li><a href="/articles/poker-charts-8max-mtt-100bb-no-limit-texas-holdem-tournaments">8-max tournament 100bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-60bb-no-limit-texas-holdem-tournaments">8-max tournament 60bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-50bb-no-limit-texas-holdem-tournaments">8-max tournament 50bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-40bb-no-limit-texas-holdem-tournaments">8-max tournament 40bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-30bb-no-limit-texas-holdem-tournaments">8-max tournament 30bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-20bb-no-limit-texas-holdem-tournaments">8-max tournament 20bb</a></li>
+<li><a href="/articles/poker-charts-8max-mtt-10bb-no-limit-texas-holdem-tournaments">8-max tournament 10bb</a></li>
+</ul>
+<p><a href="/free-poker-charts">All free charts</a>.</p>
+<p>How this page is made: RangeConverter's solver output, each hand rounded to 50%, as in the PDF. Exact frequencies for every hand and every other spot are in RangeConverter's plans.</p>
+</article>
+<div class='mt-12 flex items-center gap-4'>
+<a class="px-4 py-2 border border-yellow-deep rounded-full text-yellow-deep" href="/articles">Back to the blog</a>
+</div>
+</div>
+</div>
+<a aria-label='Back to top' class='article-top' data-article-top href='#top'>
+<span aria-hidden='true'>↑</span>
+Top
+</a>
+</div>
+
+</main>
+<turbo-frame id="cookie_consent"><section aria-labelledby='home-cookie-title' class='rc-cookie-notice'>
+<h2 id='home-cookie-title'>Your cookie preferences</h2>
+<p>
+Choose whether to allow optional cookies.
+<a data-turbo-frame="_top" href="/cookies/policy">Cookie policy</a>
+</p>
+<div class='rc-cookie-actions'>
+<form class="button_to" method="post" action="/cookies/consent?consent=false"><button type="submit">Decline optional</button><input type="hidden" name="authenticity_token" value="fsUxxj18tShp41G_ebmqCz_mKdh5XfY7Bv_rVxsbco_Rw1CDHHDuzp3SyagQ5MEHhMtR-O7ECwJfti0Y5gmhoQ" autocomplete="off" /></form>
+<form class="button_to" method="post" action="/cookies/consent?consent=true"><button type="submit">Accept optional</button><input type="hidden" name="authenticity_token" value="qpWFj3nJIJZ0fPQW2-D8qFbVeWfZsiNRuLrv1wz7A18Fk-TKWMV7cIBNbAGyvZek7fgBR04r3mjh8ymY8enQcQ" autocomplete="off" /></form>
+</div>
+</section>
+
+</turbo-frame><turbo-frame data-controller="modal" id="turbo_modal"></turbo-frame>
+<script>window.application_flashes = []</script>
+</div>
+<footer class='rc-footer'>
+<div class='rc-wrap'>
+<div class='rc-footer-columns'>
+<div>
+<a class="rc-brand" href="/"><img alt="" width="32" height="32" src="/assets/twui/logo-a34e29a7699cae789c898c363fd46302d462741fe5040c0825db18ff0c3e25cd.png" />
+<span>RangeConverter</span>
+</a><a href="mailto:Support@rangeconverter.com">support@rangeconverter.com</a>
+<div class='rc-social-links'>
+<a aria-label="RangeConverter on X" href="https://x.com/rangeconverter"><svg aria-hidden='true' fill='currentColor' height='20' viewBox='0 0 24 24' width='20'>
+<path d='M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.4-8.5L.8 2h6.5l4.5 6.8L18.9 2zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20z'></path>
+</svg>
+</a><a aria-label="Facebook" href="https://facebook.com/rangeconverter"><img alt="" width="20" height="20" src="/assets/twui/vector/footer/bx_bxl-facebook-2aaa267c2e18c9ebc3baf1e8490b9c7dc73171aa7b6bb29921567f4f65d45350.svg" />
+</a><a aria-label="Instagram" href="https://instagram.com/rangeconverterofficial"><img alt="" width="20" height="20" src="/assets/twui/vector/footer/bx_bxl-instagram-alt-f2d5edcf26b9f694c52ac9e5b49aafec1a421aed6f8f0fd8febe5c3a071989cb.svg" />
+</a><a aria-label="Discord" href="https://discord.gg/ZAzP8V6"><img alt="" width="20" height="20" src="/assets/twui/vector/footer/discord-7eb3fd0bcd6c47b84ee435b533eea8def8cf08f6e97c11ecfb01f4484cceac0d.svg" />
+</a><a aria-label="YouTube" href="https://youtube.com/rangeconverter"><img alt="" width="20" height="20" src="/assets/twui/vector/footer/youtube-ce29737ca61b2a051e90a59408695962189deaf70888943b0b031ed709dd22f9.svg" />
+</a></div>
+</div>
+<div>
+<h2>Games</h2>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">PLO, PLO5, PLO6</a>
+<a href="/games/pot-limit-omaha-plo5-and-plo6-range-viewer-and-gto-trainer">BigO</a>
+<a href="/games/short-deck-poker-range-viewer-and-gto-trainer">Short Deck</a>
+<a href="/games/texas-holdem-range-viewer-and-gto-trainer">Hold’em cash</a>
+<a href="/games/mtt-poker-range-viewer-and-gto-trainer">MTT</a>
+<a href="/games/spin-and-go-range-viewer-and-gto-trainer">Spins</a>
+
+</div>
+<div>
+<h2>Products</h2>
+<a href="/poker-trainer-and-preflop-charts">Reg</a>
+<a href="/advanced-poker-training-and-range-viewer">Pro</a>
+<a href="/my-lobby-gto-poker-solutions">Solutions library</a>
+<a href="/api">API</a>
+</div>
+<div>
+<h2>Services</h2>
+<a href="mailto:Support@rangeconverter.com">Custom solutions</a>
+<a href="mailto:Support@rangeconverter.com">Custom software</a>
+<a href="mailto:Support@rangeconverter.com">Coaching and staking groups</a>
+</div>
+<div>
+<h2>Links</h2>
+<a href="/blog">Blog</a>
+<a href="/reports/free-poker-strategy-reports.html">Free strategy reports</a>
+<a href="/free-poker-charts">Free charts</a>
+<a target="_blank" rel="noopener" href="https://youtube.com/rangeconverter">Videos</a>
+<a href="/gto-preflop-ranges-for-piosolver-and-monkersolver">Downloads</a>
+
+<a href="/articles/faq">FAQ</a>
+<a href="mailto:Support@rangeconverter.com">Affiliate programme</a>
+<a href="/cookies/policy">Privacy policy</a>
+</div>
+</div>
+<p class='rc-small'>© RangeConverter.com · Stratech Solutions Ltd. · All rights reserved.</p>
+</div>
+</footer>
+
+</body>
+</html>

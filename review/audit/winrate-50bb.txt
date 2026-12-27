@@ -1,0 +1,3 @@
+soft: rulebook +44.0 ±11.2 bb/100 | solid regular +39.4 ±13.3 | rulebook minus solid +4.5 ±11.2 | table drop 231.7 bb/100 | 30000 hands
+mixed: rulebook +27.5 ±9.7 bb/100 | solid regular +19.0 ±11.4 | rulebook minus solid +8.5 ±9.5 | table drop 210.4 bb/100 | 30000 hands
+tough: rulebook +4.0 ±7.4 bb/100 | solid regular +5.2 ±9.2 | rulebook minus solid -1.2 ±7.8 | table drop 161.7 bb/100 | 30000 hands

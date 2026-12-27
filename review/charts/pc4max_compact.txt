@@ -1,0 +1,80 @@
+PokerCoaching.com 4-max Implementable GTO Charts (100bb, no ante, 5% rake capped 1.5bb; opens 2.5bb, SB 3bb; IP 3-bet 8.5bb, OOP 3-bet 10bb; 4-bets 23bb; 5-bets all-in; BB vs SB limp raise 3.5bb; BB vs SB 3x open 3-bets to 9bb). Source PDF: https://poker-coaching.s3.amazonaws.com/tools/preflop-charts/4-max-cash-game-ranges.pdf . Pure (unmixed) charts; transcribed by pixel colour; combo totals checked against the PDF legends.
+### CO open  [runs]  combos%: raise 2.5bb 29.4, fold 70.6
+  raise 2.5bb: 22+, A2s+, K3s+, Q6s+, J7s+, T7s+, 97s+, 86s+, 76s, 65s, 54s, A8o+, KTo+, QTo+, JTo
+  fold: 102 hand classes
+### CO open, faces BTN 3-bet (8.5bb)  [runs]  combos%: call 6.5, fold 16.7, 4-bet 23bb 6.2, not opened 70.6
+  4-bet 23bb: TT+, AKs, ATs, KJs-KTs, AJo+
+  call: 99-33, AQs-AJs, A5s, KQs, QTs+, JTs, T9s, 98s, 87s, 76s
+  fold: 22, A9s-A6s, A4s-A2s, K9s-K3s, Q9s-Q6s, J9s-J7s, T8s-T7s, 97s, 86s, 65s, 54s, ATo-A8o, KTo+, QTo+, JTo
+  not opened: 102 hand classes
+### CO open, faces SB 3-bet (10bb)  [runs]  combos%: call 10.9, fold 15.2, 4-bet 23bb 3.3, not opened 70.6
+  4-bet 23bb: JJ+, AKs, A9s, AJo
+  call: TT-33, AQs-ATs, A5s-A3s, KTs+, QTs+, J9s+, T8s+, 98s, 87s, 76s, AQo+
+  fold: 22, A8s-A6s, A2s, K9s-K3s, Q9s-Q6s, J8s-J7s, T7s, 97s, 86s, 65s, 54s, ATo-A8o, KTo+, QTo+, JTo
+  not opened: 102 hand classes
+### CO open, faces BB 3-bet (10bb)  [runs]  combos%: call 11.9, fold 14.6, 4-bet 23bb 2.9, not opened 70.6
+  4-bet 23bb: QQ+, AKs, A3s, AJo
+  call: JJ-33, AQs-A8s, A5s-A4s, K9s+, QTs+, J9s+, T8s+, 98s, 87s, 76s, AQo+
+  fold: 22, A7s-A6s, A2s, K8s-K3s, Q9s-Q6s, J8s-J7s, T7s, 97s, 86s, 65s, 54s, ATo-A8o, KTo+, QTo+, JTo
+  not opened: 102 hand classes
+### BTN open  [runs]  combos%: raise 2.5bb 45.4, fold 54.6
+  raise 2.5bb: 22+, A2s+, K2s+, Q2s+, J5s+, T6s+, 96s+, 85s+, 74s+, 64s+, 53s+, A2o+, K8o+, Q9o+, J9o+, T8o+, 98o
+  fold: 75 hand classes
+### BTN vs CO open  [runs]  combos%: call 7.7, 3-bet 8.5bb 12.1, fold 80.2
+  3-bet 8.5bb: 99+, AQs+, A8s-A6s, A3s-A2s, KQs, K8s-K7s, QJs, Q9s, J9s, T8s, 97s, 87s, AKo, ATo, KJo+, QJo
+  call: 88-44, AJs-A9s, A5s-A4s, KJs-K9s, QTs, JTs, T9s, 98s, AQo-AJo
+  fold: 123 hand classes
+### BTN open, faces SB 3-bet (10bb)  [runs]  combos%: call 21.4, fold 21.1, 4-bet 23bb 2.9, not opened 54.6
+  4-bet 23bb: QQ+, AKs, A5s, K5s, Q8s, J8s
+  call: JJ-22, AQs-A6s, A4s-A2s, K6s+, Q9s+, J9s+, T7s+, 96s+, 86s+, 75s+, 65s, 53s+, ATo+, KJo+, QJo
+  fold: K4s-K2s, Q7s-Q2s, J7s-J5s, T6s, 85s, 74s, 64s, A9o-A2o, KTo-K8o, QTo-Q9o, J9o+, T8o+, 98o
+  not opened: 75 hand classes
+### BTN open, faces BB 3-bet (10bb)  [runs]  combos%: call 21.7, fold 21.1, 4-bet 23bb 2.6, not opened 54.6
+  4-bet 23bb: QQ+, AKs, A6s, K5s, Q8s
+  call: JJ-22, AQs-A7s, A5s-A2s, K6s+, Q9s+, J8s+, T7s+, 96s+, 86s+, 75s+, 65s, 53s+, ATo+, KJo+, QJo
+  fold: K4s-K2s, Q7s-Q2s, J7s-J5s, T6s, 85s, 74s, 64s, A9o-A2o, KTo-K8o, QTo-Q9o, J9o+, T8o+, 98o
+  not opened: 75 hand classes
+### SB first in  [runs]  combos%: limp 38.0, raise 3bb 24.3, fold 37.7
+  raise 3bb: KK-JJ, 33-22, AKs, ATs-A7s, A5s, KJs-KTs, K8s, K5s, K3s-K2s, QTs+, Q5s-Q2s, JTs, J7s-J4s, T9s, T6s-T5s, 96s, 64s+, 53s+, AQo-AJo, A8o-A6o, A4o, KJo, K9o-K7o, Q9o, J9o, T8o, 98o
+  limp: AA+, TT-44, AQs-AJs, A6s, A4s-A2s, KQs, K9s, K7s-K6s, K4s, Q9s-Q6s, J9s-J8s, J3s-J2s, T8s-T7s, T4s-T3s, 97s+, 95s-94s, 84s+, 74s+, 63s, 43s, AKo, ATo-A9o, A5o, A3o-A2o, KQo, KTo, K6o-K4o, QTo+, Q8o-Q5o, JTo, J8o-J7o, T9o, T7o, 97o, 86o+, 76o
+  fold: 49 hand classes
+### SB vs CO open  [runs]  combos%: 3-bet 10bb 12.1, fold 87.9
+  3-bet 10bb: 77+, A9s+, A5s-A4s, KTs+, QTs+, J9s+, T9s, 98s, AJo+, KQo
+  fold: 141 hand classes
+### SB vs BTN open  [runs]  combos%: 3-bet 10bb 16.4, fold 83.6
+  3-bet 10bb: 66+, A7s+, A5s-A2s, K9s+, Q9s+, J9s+, T8s+, 98s, ATo+, KJo+
+  fold: 131 hand classes
+### SB vs CO open + BTN 3-bet  [runs]  combos%: 4-bet 5.6, fold 94.4
+  4-bet: TT+, AJs+, KJs+, AQo+
+  fold: 157 hand classes
+### SB limp, faces BB raise (3.5bb)  [runs]  combos%: call 14.6, fold 17.2, re-raise 5.9, did not limp 62.3
+  re-raise: AA+, TT-99, AQs-AJs, KQs, K9s, Q9s, J9s, AKo, ATo-A9o
+  call: 88-44, A4s-A2s, K7s-K6s, K4s, Q8s-Q6s, J8s, T8s-T7s, 97s+, 85s+, 74s+, A5o, KQo, KTo, QTo+, JTo, T9o
+  fold: J3s-J2s, T4s-T3s, 95s-94s, 84s, 63s, 43s, A3o-A2o, K6o-K4o, Q8o-Q5o, J8o-J7o, T7o, 97o, 86o+, 76o
+  did not limp: 100 hand classes
+### SB open (3bb), faces BB 3-bet (9bb)  [runs]  combos%: call 6.9, fold 14.5, 4-bet 23bb 2.9, not opened 75.7
+  4-bet 23bb: KK-JJ, AKs, K5s, KJo
+  call: 33-22, ATs-A7s, A5s, KJs-KTs, K8s, QTs+, JTs, T9s, 65s, 54s, AQo-AJo
+  fold: K3s-K2s, Q5s-Q2s, J7s-J4s, T6s-T5s, 96s, 64s, 53s, A8o-A6o, A4o, K9o-K7o, Q9o, J9o, T8o, 98o
+  not opened: 119 hand classes
+### BB vs CO open  [runs]  combos%: call 34.5, 3-bet 10bb 10.9, fold 54.6
+  3-bet 10bb: 99+, ATs+, A5s-A2s, K9s+, Q9s+, J9s+, T9s, 76s, 65s, 54s, AQo+
+  call: 88-22, A9s-A6s, K8s-K2s, Q8s-Q2s, J8s-J4s, T8s-T5s, 95s+, 85s+, 75s-74s, 64s-63s, 53s-52s, 43s, AJo-A5o, K8o+, Q9o+, J9o+, T8o+, 98o, 87o
+  fold: 71 hand classes
+### BB vs BTN open  [runs]  combos%: call 44.9, 3-bet 10bb 12.8, fold 42.2
+  3-bet 10bb: 88+, ATs+, A7s-A5s, A2s, K9s+, Q9s+, J8s+, T8s+, 97s+, 87s, 76s, 65s, 54s, AQo+
+  call: 77-22, A9s-A8s, A4s-A3s, K8s-K2s, Q8s-Q2s, J7s-J2s, T7s-T2s, 96s-94s, 86s-84s, 75s-73s, 64s-62s, 53s-52s, 42s+, 32s, AJo-A2o, K6o+, Q8o+, J8o+, T8o+, 98o, 87o, 76o, 65o, 54o
+  fold: 50 hand classes
+### BB vs SB limp  [runs]  combos%: check 59.6, raise 3.5bb 40.4
+  raise 3.5bb: 33+, A8s+, A5s-A3s, K9s+, K6s-K5s, Q9s+, J8s+, J2s, T8s+, T4s-T2s, 97s+, 94s-92s, 86s+, 84s, 73s+, 63s+, 54s, 32s, ATo+, A5o, KJo+, K5o-K4o, Q6o-Q4o, JTo, J7o-J5o, T9o, T6o-T5o, 96o-95o, 85o, 75o-74o
+  check: 22, A7s-A6s, A2s, K8s-K7s, K4s-K2s, Q8s-Q2s, J7s-J3s, T7s-T5s, 96s-95s, 85s, 83s-82s, 72s, 62s, 53s-52s, 42s+, A9o-A6o, A4o-A2o, KTo-K6o, K3o-K2o, Q7o+, Q3o-Q2o, J9o-J8o, J4o-J2o, T8o-T7o, T4o-T2o, 97o+, 94o-92o, 86o+, 84o-82o, 76o, 73o-72o, 62o+, 52o+, 42o+, 32o
+### BB vs SB open (3bb)  [runs]  combos%: call 48.3, 3-bet 9bb 16.4, fold 35.3
+  3-bet 9bb: 88+, ATs+, A5s-A4s, KTs+, QJs, J5s, T5s, 95s, 87s, 76s, 65s, 54s, AQo+, A6o, K6o-K5o, Q6o, J8o-J7o, T7o
+  call: 77-22, A9s-A6s, A3s-A2s, K9s-K2s, QTs-Q2s, J6s+, J4s-J2s, T6s+, T4s-T2s, 96s+, 94s-92s, 86s-84s, 75s-73s, 64s-62s, 53s-52s, 42s+, 32s, AJo-A7o, A5o-A2o, K7o+, Q7o+, J9o+, T8o+, 97o+, 86o+, 76o, 65o, 54o
+  fold: 41 hand classes
+### BB vs CO open + BTN 3-bet  [runs]  combos%: 4-bet 5.6, fold 94.4
+  4-bet: TT+, AJs+, KJs+, AQo+
+  fold: 157 hand classes
+### BB vs BTN open + SB 3-bet  [runs]  combos%: 4-bet 6.6, fold 93.4
+  4-bet: 99+, ATs+, KJs+, QJs, AQo+
+  fold: 154 hand classes

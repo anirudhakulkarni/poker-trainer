@@ -1,0 +1,174 @@
+RangeConverter free "6-max 100bb small stakes" PDF, PokerStars 100z rake (5%, 2.5bb cap) (https://rangeconverter.com/downloads/6-max-100bb-Poker-Charts-100z-No-Limit-Texas-Holdem-Cash). MP = hijack.
+Sizes: open 2.5bb, SB 3bb (SB may also complete); IP 3-bet 8.48bb; SB 3-bet 10.9bb; BB 3-bet 11.03bb (10.02bb vs SB); BB vs SB limp raise 3.5bb; 4-bet 23.62-23.8bb vs IP 3-bets, 25.0bb vs blind 3-bets; SB vs BB 3-bet 4-bets to 27.06bb.
+Official totals: RFI UTG 17.16, MP 21.16, CO 27.18, BTN 40.95, SB raise 34.77 + limp 14.76.
+  MP/CO/SB facing an open are 3-bet-or-fold (no flats); BTN flats a little; BB: vUTG F74.6 C19.27 R6.13; vMP 71.71/20.72/7.56; vCO 67.93/22.61/9.46; vBTN 59.03/26.55/14.42; vSB 43.94/40.39/15.67; vs SB limp raise 39.66 / check 60.34.
+CONFIDENCE: high (transcribed totals within ~1pt on opens/defence; vs-3-bet within ~2-4pts). Unlisted hands fold.
+
+### UTG RFI   approx totals {'R': 17.3, 'C': 0.0, 'A': 0.0, 'F': 82.7}
+  always raise: AA AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K5s AQo KQo QQ QJs QTs Q9s AJo KJo QJo JJ JTs ATo TT 99 88
+  50% raise / 50% fold: K7s K6s KTo 77 66
+### MP(HJ) RFI   approx totals {'R': 21.1, 'C': 0.0, 'A': 0.0, 'F': 78.9}
+  always raise: AA AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s AQo KQo QQ QJs QTs Q9s AJo KJo QJo JJ JTs J9s ATo KTo QTo TT 99 88 77 66
+  50% raise / 50% fold: K4s Q8s T9s A9o A5o
+### CO RFI   approx totals {'R': 27.2, 'C': 0.0, 'A': 0.0, 'F': 72.8}
+  always raise: AA AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s K4s K3s AQo KQo QQ QJs QTs Q9s Q8s Q7s Q6s AJo KJo QJo JJ JTs J9s J8s ATo KTo QTo JTo TT T9s T8s A9o 99 A8o 88 77 66 A5o 55
+  50% raise / 50% fold: Q5s K9o 98s 44
+### BTN RFI   approx totals {'R': 40.6, 'C': 0.0, 'A': 0.0, 'F': 59.4}
+  always raise: AA AKs AQs AJs ATs A9s A8s A7s A6s A5s A4s A3s A2s AKo KK KQs KJs KTs K9s K8s K7s K6s K5s K4s K3s K2s AQo KQo QQ QJs QTs Q9s Q8s Q7s Q6s Q5s Q4s Q3s AJo KJo QJo JJ JTs J9s J8s J7s J6s J5s ATo KTo QTo JTo TT T9s T8s T7s T6s A9o K9o Q9o J9o T9o 99 98s 97s 96s A8o 88 87s 86s A7o 77 76s A6o 66 65s A5o 55 A4o 44 33
+  50% raise / 50% fold: K8o J8o T8o 75s 54s A3o 22
+### SB RFI   approx totals {'R': 35.1, 'C': 13.7, 'A': 0.0, 'F': 51.3}
+  always call: T5s
+  always raise: AA AKs AQs AJs ATs A9s A8s AKo KK KQs KJs KTs K4s K3s K2s AQo KQo QQ QJs QTs Q7s Q6s Q5s Q4s Q3s AJo JJ JTs J7s J6s J5s TT T7s T6s A9o K9o Q9o T9o 97s 96s A8o 87s 86s A7o 76s 75s A6o 65s A5o 54s 22
+  50% call / 50% fold: J3s T4s 95s Q8o K6o A2o
+  50% raise / 50% call: A7s A6s A5s A4s A3s A2s K9s K8s K7s K6s K5s Q9s Q8s Q2s KJo QJo J9s J8s J4s ATo KTo QTo JTo T9s T8s J9o 99 98s K8o J8o T8o 98o 88 85s K7o 77 74s 66 64s 55 53s A4o 44 A3o 33
+### MP vs UTG open   approx totals {'R': 7.8, 'C': 0.0, 'A': 0.0, 'F': 92.2}
+  always raise: AA AKs AQs AJs A5s A4s AKo KK KQs KJs KTs AQo KQo QQ JJ
+  50% raise / 50% fold: ATs A7s A3s TT 66
+### CO vs UTG open   approx totals {'R': 7.8, 'C': 0.0, 'A': 0.0, 'F': 92.2}
+  always raise: AA AKs AQs AJs A5s A4s A3s AKo KK KQs KJs KTs AQo KQo QQ JJ
+  50% raise / 50% fold: ATs TT 77
+### CO vs MP open   approx totals {'R': 10.0, 'C': 0.0, 'A': 0.0, 'F': 90.0}
+  always raise: AA AKs AQs AJs ATs A5s A4s A3s AKo KK KQs KJs AQo KQo QQ QJs AJo JJ
+  50% raise / 50% fold: KTs KJo TT 88 77 66
+### BTN vs UTG open   approx totals {'R': 7.8, 'C': 2.5, 'A': 0.0, 'F': 89.7}
+  always raise: AA AKs AQs A4s A3s AKo KK KQo QQ QJs
+  50% call / 50% fold: 99 88 77
+  50% raise / 50% call: AJs ATs A5s KQs KJs KTs AQo JJ TT
+  50% raise / 50% fold: A9s A7s A2s K6s K5s QTs AJo
+### BTN vs MP open   approx totals {'R': 10.3, 'C': 1.6, 'A': 0.0, 'F': 88.1}
+  always raise: AA AKs AQs A5s A4s A3s A2s AKo KK AQo KQo QQ QTs AJo JJ
+  50% raise / 50% call: AJs ATs KQs KJs KTs QJs TT 99 88
+  50% raise / 50% fold: A9s A8s KJo 77 66
+### BTN vs CO open   approx totals {'R': 13.8, 'C': 0.0, 'A': 0.0, 'F': 86.2}
+  always raise: AA AKs AQs AJs ATs A9s A5s A4s A3s AKo KK KQs KJs KTs AQo KQo QQ QJs QTs AJo KJo JJ ATo TT 99
+  50% raise / 50% fold: A8s A2s K9s QJo JTs 88 77 66
+### SB vs UTG open   approx totals {'R': 6.7, 'C': 0.0, 'A': 0.0, 'F': 93.3}
+  always raise: AA AKs AQs AJs A5s AKo KK KQs KJs KTs QQ QJs JJ
+  50% raise / 50% fold: ATs A4s AQo QTs TT 99 77
+### SB vs MP open   approx totals {'R': 8.3, 'C': 0.0, 'A': 0.0, 'F': 91.7}
+  always raise: AA AKs AQs AJs ATs A5s AKo KK KQs KJs KTs AQo QQ QJs QTs JJ TT
+  50% raise / 50% fold: A9s A4s KQo 99 88
+### SB vs CO open   approx totals {'R': 11.4, 'C': 0.0, 'A': 0.0, 'F': 88.6}
+  always raise: AA AKs AQs AJs ATs A5s A4s AKo KK KQs KJs KTs AQo KQo QQ QJs QTs AJo JJ JTs TT 99
+  50% raise / 50% fold: A9s K9s KJo 88 77 66
+### SB vs BTN open   approx totals {'R': 15.2, 'C': 0.0, 'A': 0.0, 'F': 84.8}
+  always raise: AA AKs AQs AJs ATs A9s A8s A5s A4s AKo KK KQs KJs KTs K9s AQo KQo QQ QJs QTs AJo KJo JJ JTs J9s ATo TT T9s 99 88 77
+  50% raise / 50% fold: A7s Q9s KTo 66
+### BB vs UTG open   approx totals {'R': 5.4, 'C': 19.5, 'A': 0.0, 'F': 75.1}
+  always call: AJs A9s A8s A6s A2s K9s K8s K7s K5s AQo KQo AJo JTs J9s J8s ATo TT T9s T8s T7s 99 98s 97s 96s 88 87s 86s 77 76s 75s 66 65s 64s 55 53s 44 43s 33 22
+  always raise: AA AKs AKo KK KQs QQ QJs
+  50% call / 50% fold: K4s K3s Q6s Q5s KJo QJo 85s 52s
+  50% raise / 50% call: AQs ATs A7s A5s A4s A3s KJs KTs K6s QTs Q9s Q8s JJ 54s
+### BB vs MP open   approx totals {'R': 6.2, 'C': 22.3, 'A': 0.0, 'F': 71.5}
+  always call: ATs A9s A8s A7s A6s A2s K9s K8s K3s AQo KQo AJo KJo QJo J9s J8s ATo T9s T8s T7s 99 98s 97s 96s 88 87s 86s 77 76s 66 65s 64s 55 53s 44 43s 33 22
+  always raise: AA AKs AQs AKo KK QQ QJs
+  50% call / 50% fold: K2s Q7s Q6s Q5s KTo QTo JTo A9o 85s 74s 52s 42s
+  50% raise / 50% call: AJs A5s A4s A3s KQs KJs KTs K7s K6s K5s K4s QTs Q9s Q8s JJ JTs TT 75s 54s
+### BB vs CO open   approx totals {'R': 8.5, 'C': 23.5, 'A': 0.0, 'F': 68.0}
+  always call: ATs A9s A8s A7s A6s A2s K9s K8s K7s K5s K3s K2s Q5s AJo ATo KTo QTo JTo T9s T8s T7s A9o 99 98s 97s 96s 88 87s 86s 77 76s 75s 66 65s 55 54s 53s 44 43s 33 22
+  always raise: AA AKs AQs AKo KK QQ JJ
+  50% call / 50% fold: A8o 85s 74s 63s 52s
+  50% raise / 50% call: AJs A5s A4s A3s KQs KJs KTs K6s K4s AQo KQo QJs QTs Q9s Q8s Q7s Q6s Q4s KJo QJo JTs J9s J8s J7s TT 64s
+### BB vs BTN open   approx totals {'R': 14.9, 'C': 25.2, 'A': 0.0, 'F': 59.9}
+  always call: A9s A8s A7s A6s A3s A2s K9s K8s K5s K4s K3s K2s QJs Q8s Q7s Q6s Q5s Q3s Q2s J6s J4s ATo A9o J9o T9o 97s 96s A8o 86s 85s 75s 74s 66 64s 55 53s 44 43s 33 22
+  always raise: AA AKs AQs AJs A5s A4s AKo KK KQs KJs AQo QQ JJ TT T9s 99
+  50% call / 50% fold: J3s Q9o 63s 52s A4o
+  50% raise / 50% call: ATs KTs K7s K6s KQo QTs Q9s Q4s AJo KJo QJo JTs J9s J8s J7s J5s KTo QTo JTo T8s T7s T6s K9o 98s 88 87s A7o 77 76s 65s A5o 54s
+### BB vs SB open   approx totals {'R': 16.0, 'C': 40.4, 'A': 0.0, 'F': 43.6}
+  always call: ATs A9s A8s A7s A6s A5s A4s A3s A2s KTs K9s K8s K7s K6s K5s K4s K3s K2s KQo QJs QTs Q9s Q8s Q7s Q6s Q5s Q4s Q3s Q2s AJo KJo QJo JTs J9s J8s J7s J6s ATo KTo QTo JTo T9s T8s T7s A9o T9o 98s 97s 96s 95s A8o 98o 88 87s 86s 85s 77 76s 75s 74s 65s 64s 63s 55 54s 53s 52s 44 43s 42s 33 32s 22
+  always raise: AA AKs AQs AJs AKo KK KQs AQo QQ JJ TT T2s A2o
+  50% call / 50% fold: 84s 87o 73s 76o 65o 54o
+  50% raise / 50% call: KJs J5s J4s J3s J2s T6s T5s T4s T3s K9o Q9o J9o 99 K8o Q8o J8o T8o A7o K7o A6o K6o 66 A5o A4o A3o
+  50% raise / 50% fold: J7o T7o K5o
+### BB vs SB limp   approx totals {'R': 41.8, 'C': 58.2, 'A': 0.0, 'F': 0.0}
+  always call: A6s A2s K8s K7s K4s K2s Q8s Q7s Q6s Q3s Q2s J8s J7s J6s KTo QTo JTo T7s T2s K9o T9o A8o K8o 83s A7o 75s 72s 65s J5o 53s 52s Q4o J4o 94o 84o 43s 42s 93o 83o 73o 63o 92o 82o 72o 62o 42o 32o
+  always raise: AA AKs AQs AJs ATs A9s A5s AKo KK KQs KJs KTs AQo KQo QQ QJs QTs AJo JJ JTs TT 99 88 84s 77 66
+  50% raise / 50% call: A8s A7s A4s A3s K9s K6s K5s K3s Q9s Q5s Q4s KJo QJo J9s J5s J4s J3s J2s ATo T9s T8s T6s T5s T4s T3s A9o Q9o J9o 98s 97s 96s 95s 94s 93s 92s Q8o J8o T8o 98o 87s 86s 85s 82s K7o Q7o J7o T7o 97o 87o 76s 74s 73s A6o K6o Q6o J6o T6o 96o 86o 76o 64s 63s 62s A5o K5o Q5o T5o 95o 85o 75o 65o 55 54s A4o K4o T4o 74o 64o 54o 44 A3o K3o Q3o J3o T3o 53o 43o 33 32s A2o K2o Q2o J2o T2o 52o 22
+### UTG vs MP 3bet   approx totals {'R': 25.4, 'C': 4.2, 'A': 0.0, 'F': 70.4}
+  always call: T9s* 87s* 76s* 65s* 55* 54s*
+  always raise: AA AKs AJs AKo KK KQs QQ
+  50% call / 50% fold: 66*
+  50% raise / 50% call: AQs JJ
+  50% raise / 50% fold: ATs KJs KTs AQo
+### UTG vs CO 3bet   approx totals {'R': 28.6, 'C': 3.0, 'A': 0.0, 'F': 68.5}
+  always call: T9s* 76s* 65s* 54s*
+  always raise: AA AKs AJs AKo KK KQs QQ JJ
+  50% call / 50% fold: 66* 55*
+  50% raise / 50% call: AQs
+  50% raise / 50% fold: ATs KJs KTs AQo TT
+### UTG vs BTN 3bet   approx totals {'R': 24.6, 'C': 8.1, 'A': 0.0, 'F': 67.4}
+  always call: AQs T9s* 76s* 65s* 55* 54s*
+  always raise: AA AKs AKo KK KQs KJs QQ
+  50% call / 50% fold: TT 77* 66*
+  50% raise / 50% call: AJs JJ
+  50% raise / 50% fold: ATs KTs AQo
+### UTG vs SB 3bet   approx totals {'R': 16.4, 'C': 23.5, 'A': 0.0, 'F': 60.1}
+  always call: AQs QQ JJ T9s* 87s* 76s* 66* 65s* 55* 54s*
+  always raise: AA AKs KK
+  50% call / 50% fold: A4s QJs QTs JTs TT 99 88 77*
+  50% raise / 50% call: AJs A5s AKo KQs KJs
+  50% raise / 50% fold: KTs AQo
+### UTG vs BB 3bet   approx totals {'R': 10.1, 'C': 30.2, 'A': 0.0, 'F': 59.7}
+  always call: AQs AJs A5s KQs QQ JJ T9s* 77* 76s* 66* 65s* 54s*
+  always raise: AA AKs
+  50% call / 50% fold: A4s KTs QJs QTs JTs TT 99 88
+  50% raise / 50% call: ATs AKo KK KJs
+### MP vs CO 3bet   approx totals {'R': 25.1, 'C': 3.0, 'A': 0.0, 'F': 71.8}
+  always call: 98s* 87s* 76s* 65s* 54s* 44* 33*
+  always raise: AA AKs AKo KK KQs KJs KTs AQo QQ JJ
+  50% call / 50% fold: 55*
+  50% raise / 50% call: AQs AJs
+  50% raise / 50% fold: TT
+### MP vs BTN 3bet   approx totals {'R': 26.8, 'C': 3.3, 'A': 0.0, 'F': 69.9}
+  always call: 76s* 65s* 54s* 33*
+  always raise: AA AKs AKo KK KQs KJs KTs AQo QQ JJ TT
+  50% call / 50% fold: T9s* 55*
+  50% raise / 50% call: AQs AJs
+  50% raise / 50% fold: ATs
+### MP vs SB 3bet   approx totals {'R': 15.5, 'C': 19.0, 'A': 0.0, 'F': 65.5}
+  always call: AQs TT 76s* 65s* 54s* 33*
+  always raise: AA AKs KK
+  50% call / 50% fold: ATs QJs JTs T9s* 99 88 77 66* 55*
+  50% raise / 50% call: AJs A5s AKo KQs KJs KTs QQ JJ
+  50% raise / 50% fold: AQo
+### MP vs BB 3bet   approx totals {'R': 12.8, 'C': 27.6, 'A': 0.0, 'F': 59.6}
+  always call: AQs AJs A5s KQs KJs QQ QJs JJ TT T9s* 98s* 87s* 76s* 65s* 55* 54s* 44* 33*
+  always raise: AA AKs KK
+  50% call / 50% fold: A8s QTs JTs 99 88 77 66*
+  50% raise / 50% call: ATs A4s AKo KTs
+  50% raise / 50% fold: A9s AQo
+### CO vs BTN 3bet   approx totals {'R': 23.2, 'C': 6.0, 'A': 0.0, 'F': 70.8}
+  always call: AQs 87s* 76s* 65s* 54s* 33* 22*
+  always raise: AA AKs AKo KK KJs KTs AQo QQ JJ TT
+  50% call / 50% fold: 44*
+  50% raise / 50% call: AJs ATs KQs 99 88
+  50% raise / 50% fold: QJs AJo
+### CO vs SB 3bet   approx totals {'R': 16.2, 'C': 19.2, 'A': 0.0, 'F': 64.5}
+  always call: AQs AJs KQs JTs TT 87s* 76s* 65s* 54s* 44* 33* 22*
+  always raise: AA AKs KK QQ
+  50% call / 50% fold: QJs QTs T9s 88 77 66
+  50% raise / 50% call: ATs A5s AKo KJs KTs AQo JJ 99
+  50% raise / 50% fold: KQo AJo
+### CO vs BB 3bet   approx totals {'R': 9.4, 'C': 27.8, 'A': 0.0, 'F': 62.8}
+  always call: AQs AJs ATs A5s KQs KJs KTs QJs JJ JTs TT 99 88 87s* 76s* 65s* 54s* 44* 33* 22*
+  always raise: AA AKs KK
+  50% call / 50% fold: A4s K6s QTs 98s* 77 66 55
+  50% raise / 50% call: A9s A8s AKo AQo QQ
+### BTN vs SB 3bet   approx totals {'R': 14.9, 'C': 22.7, 'A': 0.0, 'F': 62.4}
+  always call: AQs AJs ATs A5s KQs KJs KTs K9s QJs QTs JTs 99 88 77 66 54s* 22*
+  always raise: AA AKs AKo KK QQ JJ
+  50% call / 50% fold: A4s K6s T8s 98s 87s 76s 55 44 33
+  50% raise / 50% call: A9s A8s AQo KQo AJo J9s TT T9s
+  50% raise / 50% fold: KJo ATo
+### BTN vs BB 3bet   approx totals {'R': 13.5, 'C': 28.3, 'A': 0.0, 'F': 58.2}
+  always call: AQs AJs ATs A9s A8s A5s A4s KQs KJs KTs K9s QJs QTs JTs J9s TT T9s 99 88 77 66 55
+  always raise: AA AKs AKo KK QQ
+  50% call / 50% fold: K6s Q9s T8s 98s 87s 76s 54s* 44 33 22*
+  50% raise / 50% call: A7s A6s A3s AQo KQo AJo KJo JJ
+  50% raise / 50% fold: ATo
+### SB vs BB 3bet   approx totals {'R': 19.6, 'C': 19.2, 'A': 0.0, 'F': 61.2}
+  always call: AJs ATs A9s A8s A7s* A6s* A5s* A4s* KQs KJs KTs K9s* K8s* QJs QTs Q9s* JTs J9s* T9s* T8s* 99* 88* 77* 66* 55*
+  always raise: AA AKs AQs A2s* AKo KK KQo QQ AJo* JJ ATo* TT
+  50% call / 50% fold: K7s* K6s* 76s 44* 33*
+  50% raise / 50% call: A3s* AQo* KJo*
+  50% raise / 50% fold: QJo*

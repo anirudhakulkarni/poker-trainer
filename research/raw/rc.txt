@@ -1,0 +1,595 @@
+
+9-Max 100bb Cash Preflop Charts (GTO) | RangeConverter
+Skip to content
+RangeConverter
+Games
+PLO, PLO5, PLO6
+BigO
+Short Deck
+Hold’em cash
+MTT
+Spins
+GTO Trainer
+GTO Viewer
+API
+Plans
+Learn
+Blog
+Free strategy reports
+Free charts
+Videos
+Downloads
+EN
+BR
+Log in
+Sign up free
+Menu
+Sign up free
+Games
+PLO, PLO5, PLO6
+BigO
+Short Deck
+Hold’em cash
+MTT
+Spins
+GTO Trainer
+GTO Viewer
+API
+Plans
+Learn
+Blog
+Free strategy reports
+Free charts
+Videos
+Downloads
+Solutions library
+EN
+BR
+Contents
+9-max opening ranges by seat
+Practise preflop in the Trainer, free
+54 charts as text
+More free charts
+9-max 100bb cash preflop charts (GTO)
+By RangeConverter
+· Updated November 2026
+9-max 100bb opening ranges for every seat, from UTG (raise 10.1% of hands) to the SB (raise 46.4%), plus 54 charts for facing a raise or a 3-bet. These ranges come from RangeConverter's solver, for 9-max No Limit Hold'em live cash games, 100 big blinds deep. They are free, and you can practise them in the GTO Trainer. Each hand is rounded to the nearest 50%: "half" means that action half the time.
+Download the full chart set as a PDF (free, no account).
+Contents
+9-max opening ranges by seat
+Practise preflop in the Trainer, free
+54 charts as text
+More free charts
+9-max opening ranges by seat
+UTG opening range
+Fold 89.9%, raise to 3bb 10.1%.
+Always raise to 3bb: 99+; A8s+, A5s-A4s, KTs+, QJs, JTs; AQo+
+Half fold, half raise to 3bb: 88; A7s-A6s, K9s, K5s, QTs; KQo
+Every other hand folds.
+UTG1 opening range
+Fold 88.6%, raise to 3bb 11.4%.
+Always raise to 3bb: 88+; A8s+, A5s-A4s, KTs+, QTs+, JTs; AQo+
+Half fold, half raise to 3bb: 77; A7s-A6s, K9s, K5s; AJo, KQo
+Every other hand folds.
+MP opening range
+Fold 86.7%, raise to 3bb 13.3%.
+Always raise to 3bb: 88+; A4s+, K9s+, QTs+, JTs, T9s; AJo+, KQo
+Half fold, half raise to 3bb: 77-66; A3s, K5s, 76s; KJo
+Every other hand folds.
+LJ opening range
+Fold 84.2%, raise to 3bb 15.8%.
+Always raise to 3bb: 77+; A3s+, K8s+, QTs+, JTs, T9s; AJo+, KQo
+Half fold, half raise to 3bb: 66; K6s-K5s, Q9s, J9s, 76s; ATo, KJo
+Every other hand folds.
+HJ opening range
+Fold 80.2%, raise to 3bb 19.8%.
+Always raise to 3bb: 66+; A2s+, K6s+, Q9s+, J9s+, T9s; ATo+, KJo+, QJo
+Half fold, half raise to 3bb: 55; K5s, T8s, 76s, 54s; KTo, QTo
+Every other hand folds.
+CO opening range
+Fold 74.4%, raise to 3bb 25.6%.
+Always raise to 3bb: 55+; A2s+, K4s+, Q8s+, J8s+, T8s+, 98s; A9o+, KTo+, QTo+, JTo
+Half fold, half raise to 3bb: 44-33; Q7s-Q6s, 97s, 87s, 76s, 54s
+Every other hand folds.
+BTN opening range
+Fold 59.5%, raise to 3bb 40.5%.
+Always raise to 3bb: 22+; A2s+, K2s+, Q3s+, J5s+, T6s+, 96s+, 86s+, 76s, 65s, 54s; A4o+, K9o+, Q9o+, J9o+, T9o
+Half fold, half raise to 3bb: 75s; K8o, T8o
+Every other hand folds.
+SB opening range
+Fold 53.6%, raise to 3bb 46.4%.
+Always raise to 3bb: 22+; A2s+, K2s+, Q2s+, J3s+, T5s+, 96s+, 85s+, 75s+, 64s+, 53s+; A4o+, K7o+, Q9o+, J9o+, T8o+, 98o
+Half fold, half raise to 3bb: A3o, Q8o, J8o
+Every other hand folds.
+Practise preflop in the Trainer, free
+The GTO Trainer on the free 6-max 40bb sim: A♠︎ J♥︎ under the gun, fold or raise to 2bb.
+The GTO Trainer deals you preflop hands and marks every answer against the solver. The charts on this page round each hand to 50%. The 9-max 100bb sim behind them has every seat, every spot and the exact frequency for every hand, and it is in Reg at $49 a month. Want to try the Trainer first? A free account has a 6-max 40bb Hold'em sim to practise on. No card needed.
+Practise preflop free in the Trainer
+54 charts as text
+Jump to a seat: UTG1 · MP · LJ · HJ · CO · BTN · SB
+UTG1 facing a raise from UTG
+Fold 94.8%, call 1.4%, raise to 10bb 3.8%.
+Always raise to 10bb: AA KK AKs KQs AKo
+Half call, half raise to 10bb: QQ AQs
+Half fold, half raise to 10bb: AJs ATs A5s A4s KJs KTs
+Half fold, half call: JJ
+Every other hand folds.
+MP facing a raise from UTG
+Fold 94.3%, call 1.9%, raise to 10bb 3.8%.
+Always raise to 10bb: AA KK AKs KQs AKo
+Half call, half raise to 10bb: QQ AQs AJs
+Half fold, half raise to 10bb: A5s A4s KJs KTs
+Half fold, half call: JJ TT
+Every other hand folds.
+MP facing a raise from UTG1
+Fold 93.7%, call 2.1%, raise to 10bb 4.3%.
+Always raise to 10bb: AA KK AKs A5s KQs KTs AKo
+Half call, half raise to 10bb: QQ JJ AQs AJs
+Half fold, half raise to 10bb: ATs A4s KJs K6s
+Half fold, half call: TT 99
+Every other hand folds.
+LJ facing a raise from UTG
+Fold 93.6%, call 2.6%, raise to 10bb 3.8%.
+Always raise to 10bb: AA KK AKs KQs
+Always call: AQs
+Half call, half raise to 10bb: QQ JJ AJs A5s KJs AKo
+Half fold, half raise to 10bb: A4s KTs
+Half fold, half call: TT 99 88 ATs
+Every other hand folds.
+LJ facing a raise from UTG1
+Fold 93.0%, call 2.7%, raise to 10bb 4.3%.
+Always raise to 10bb: AA KK AKs A4s KJs KTs
+Always call: AQs
+Half call, half raise to 10bb: QQ JJ AJs ATs A5s KQs AKo
+Half fold, half raise to 10bb: K6s
+Half fold, half call: TT 99 88
+Every other hand folds.
+LJ facing a raise from MP
+Fold 92.5%, call 2.8%, raise to 10bb 4.8%.
+Always raise to 10bb: AA KK AKs A4s KJs KTs
+Always call: AQs
+Half call, half raise to 10bb: QQ JJ TT AJs ATs A5s KQs AKo
+Half fold, half raise to 10bb: K5s AQo
+Half fold, half call: 99 88
+Every other hand folds.
+HJ facing a raise from UTG
+Fold 92.6%, call 3.5%, raise to 10bb 3.9%.
+Always raise to 10bb: AA KK AKs
+Always call: JJ AQs
+Half call, half raise to 10bb: QQ AJs ATs A5s A4s KQs KJs KTs AKo
+Half fold, half raise to 10bb: K6s
+Half fold, half call: TT 99 88 77 JTs 54s
+Every other hand folds.
+HJ facing a raise from UTG1
+Fold 92.0%, call 3.6%, raise to 10bb 4.4%.
+Always raise to 10bb: AA KK AKs A4s KJs
+Always call: AQs
+Half call, half raise to 10bb: QQ JJ TT AJs ATs A5s KQs KTs AKo
+Half fold, half raise to 10bb: K6s AQo
+Half fold, half call: 99 88 77 JTs 54s
+Every other hand folds.
+HJ facing a raise from MP
+Fold 91.5%, call 3.7%, raise to 10bb 4.8%.
+Always raise to 10bb: AA KK AKs A4s KJs
+Always call: AQs
+Half call, half raise to 10bb: QQ JJ TT AJs ATs A5s KQs KTs AKo
+Half fold, half raise to 10bb: K6s K5s 65s AQo
+Half fold, half call: 99 88 77 JTs 54s
+Every other hand folds.
+HJ facing a raise from LJ
+Fold 90.9%, call 3.3%, raise to 10bb 5.8%.
+Always raise to 10bb: AA KK AKs A4s KJs KTs AQo
+Half call, half raise to 10bb: QQ JJ TT 99 AQs AJs ATs A5s KQs AKo
+Half fold, half raise to 10bb: A8s K9s K5s 65s
+Half fold, half call: 88 77 JTs
+Every other hand folds.
+CO facing a raise from UTG
+Fold 91.2%, call 5.0%, raise to 10bb 3.9%.
+Always raise to 10bb: AA KK AKs
+Always call: QQ JJ TT AQs
+Half call, half raise to 10bb: AJs ATs A5s A4s KQs KJs KTs AKo
+Half fold, half raise to 10bb: A3s K6s
+Half fold, half call: 99 88 77 66 QJs JTs 65s 54s
+Every other hand folds.
+CO facing a raise from UTG1
+Fold 90.7%, call 5.0%, raise to 10bb 4.4%.
+Always raise to 10bb: AA KK AKs
+Always call: TT 99 AQs
+Half call, half raise to 10bb: QQ JJ AJs ATs A5s A4s KQs KJs KTs AKo
+Half fold, half raise to 10bb: A3s K6s K5s AQo
+Half fold, half call: 88 77 66 QJs JTs 65s 54s
+Every other hand folds.
+CO facing a raise from MP
+Fold 89.8%, call 5.3%, raise to 10bb 4.9%.
+Always raise to 10bb: AA KK AKs KJs
+Always call: 99 AQs
+Half call, half raise to 10bb: QQ JJ TT 88 AJs ATs A5s A4s KQs KTs 65s AKo AQo
+Half fold, half raise to 10bb: A8s A3s K9s K6s K5s
+Half fold, half call: 77 66 55 QJs QTs JTs 54s
+Every other hand folds.
+CO facing a raise from LJ
+Fold 89.2%, call 5.1%, raise to 10bb 5.8%.
+Always raise to 10bb: AA KK AKs
+Always call: 99 KQs
+Half call, half raise to 10bb: QQ JJ TT 88 AQs AJs ATs A5s A4s KJs KTs QJs AKo AQo
+Half fold, half raise to 10bb: A8s K9s K6s K5s KQo
+Half fold, half call: 77 66 A9s QTs JTs 54s
+Every other hand folds.
+CO facing a raise from HJ
+Fold 88.4%, call 4.8%, raise to 10bb 6.8%.
+Always raise to 10bb: AA KK AKs A8s AKo
+Always call: AJs KQs
+Half call, half raise to 10bb: QQ JJ TT 99 88 AQs ATs A9s A5s A4s KJs KTs QJs QTs JTs AQo
+Half fold, half raise to 10bb: A7s K9s K5s AJo KQo
+Half fold, half call: 77 66 55 54s
+Every other hand folds.
+BTN facing a raise from UTG
+Fold 89.3%, call 7.0%, raise to 10bb 3.7%.
+Always raise to 10bb: AA KK AKs
+Always call: QQ JJ TT 99 88 AQs AJs ATs QJs JTs 54s
+Half call, half raise to 10bb: A5s A4s A3s KQs KJs KTs AKo
+Half fold, half raise to 10bb: K6s AQo
+Half fold, half call: 77 66 55 44 33 22 A8s QTs T9s 76s 65s
+Every other hand folds.
+BTN facing a raise from UTG1
+Fold 88.6%, call 7.0%, raise to 10bb 4.4%.
+Always raise to 10bb: AA KK AKs
+Always call: JJ TT 99 88 AQs AJs ATs JTs
+Half call, half raise to 10bb: QQ A5s A4s KQs KJs KTs QJs AKo AQo
+Half fold, half raise to 10bb: A3s K9s K6s K5s
+Half fold, half call: 77 66 55 44 33 22 A9s A8s QTs T9s 76s 65s 54s
+Every other hand folds.
+BTN facing a raise from MP
+Fold 87.4%, call 7.7%, raise to 10bb 4.9%.
+Always raise to 10bb: AA KK AKs
+Always call: JJ TT 99 88 77 KQs QTs JTs
+Half call, half raise to 10bb: QQ AQs AJs ATs A8s A5s A4s A3s KJs KTs QJs 65s AKo AQo
+Half fold, half raise to 10bb: K9s K6s K5s
+Half fold, half call: 66 55 44 33 22 A9s T9s 76s 54s
+Every other hand folds.
+BTN facing a raise from LJ
+Fold 86.6%, call 7.8%, raise to 10bb 5.7%.
+Always raise to 10bb: AA KK AKs
+Always call: TT 99 88 77 AJs KQs JTs
+Half call, half raise to 10bb: QQ JJ AQs ATs A9s A8s A5s A4s A3s KJs KTs QJs QTs T9s 65s AKo AQo
+Half fold, half raise to 10bb: A7s K9s K8s K5s AJo KQo
+Half fold, half call: 66 55 44 33 22 76s 54s
+Every other hand folds.
+BTN facing a raise from HJ
+Fold 85.0%, call 8.2%, raise to 10bb 6.8%.
+Always raise to 10bb: AA KK AKs AKo
+Always call: 99 88 77 66 AJs KQs KTs JTs
+Half call, half raise to 10bb: QQ JJ TT AQs ATs A9s A8s A7s A5s A4s A3s KJs K9s QJs QTs T9s AQo AJo KQo
+Half fold, half raise to 10bb: A6s K8s K5s
+Half fold, half call: 55 44 33 22 65s 54s
+Every other hand folds.
+BTN facing a raise from CO
+Fold 83.2%, call 7.8%, raise to 10bb 9.0%.
+Always raise to 10bb: AA KK QQ AKs AQs A6s Q9s AKo
+Always call: 88 77 66 AJs ATs KQs QJs
+Half call, half raise to 10bb: JJ TT 99 A9s A8s A7s A5s A4s A3s KJs KTs K9s QTs JTs T9s AQo AJo KQo KJo
+Half fold, half raise to 10bb: K8s J9s ATo
+Half fold, half call: 55 44 33 22 54s
+Every other hand folds.
+SB facing a raise from UTG
+Fold 94.3%, call 1.7%, raise to 12bb 4.0%.
+Always raise to 12bb: AA KK AKs KQs AKo
+Half call, half raise to 12bb: QQ JJ AQs AJs
+Half fold, half raise to 12bb: A5s A4s KJs KTs
+Half fold, half call: TT
+Every other hand folds.
+SB facing a raise from UTG1
+Fold 94.0%, call 1.6%, raise to 12bb 4.4%.
+Always raise to 12bb: AA KK QQ AKs KQs AKo
+Half call, half raise to 12bb: JJ AQs AJs
+Half fold, half raise to 12bb: ATs A5s A4s KJs KTs
+Half fold, half call: TT
+Every other hand folds.
+SB facing a raise from MP
+Fold 92.7%, call 2.3%, raise to 12bb 5.0%.
+Always raise to 12bb: AA KK QQ AKs A5s KQs KJs AKo
+Half call, half raise to 12bb: JJ TT AQs AJs ATs
+Half fold, half raise to 12bb: A4s KTs QJs
+Half fold, half call: 99 88
+Every other hand folds.
+SB facing a raise from LJ
+Fold 92.1%, call 1.8%, raise to 12bb 6.2%.
+Always raise to 12bb: AA KK QQ AKs AQs A5s KQs KJs KTs QJs AKo
+Half call, half raise to 12bb: JJ TT 99 AJs ATs
+Half fold, half raise to 12bb: A4s AQo
+Half fold, half call: 88
+Every other hand folds.
+SB facing a raise from HJ
+Fold 91.4%, call 0.8%, raise to 12bb 7.8%.
+Always raise to 12bb: AA KK QQ JJ TT 99 AKs AQs AJs ATs A5s KQs KJs KTs QJs AKo AQo
+Half fold, half raise to 12bb: 88 A4s QTs JTs
+Every other hand folds.
+SB facing a raise from CO
+Fold 89.7%, call 0.6%, raise to 12bb 9.7%.
+Always raise to 12bb: AA KK QQ JJ TT 99 AKs AQs AJs ATs A9s A5s KQs KJs KTs QJs QTs JTs AKo AQo
+Half fold, half raise to 12bb: 88 K9s AJo KQo
+Every other hand folds.
+SB facing a raise from BTN
+Fold 85.5%, call 1.3%, raise to 12bb 13.3%.
+Always raise to 12bb: AA KK QQ JJ TT 99 88 77 AKs AQs AJs ATs A9s A8s A7s A5s KQs KJs KTs K9s QJs QTs JTs J9s T9s T8s AKo AQo AJo KQo
+Half fold, half raise to 12bb: 66 A4s Q9s ATo KJo
+Every other hand folds.
+UTG1 facing a 3-bet from MP
+Fold 61.5%, call 19.0%, raise to 26bb 18.4%, all-in 1.1%.
+Always raise to 26bb: AA KK
+Always call: QQ 66* 55* 44* AQs 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AKs A5s AKo
+Half fold, half call: JJ 77* AJs T9s*
+Every other hand folds or is not in the range here.
+UTG1 facing a 3-bet from HJ
+Fold 56.7%, call 23.8%, raise to 26bb 18.0%, all-in 1.6%.
+Always raise to 26bb: AA KK AKs
+Always call: QQ 77* 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: A5s AKo
+Half fold, half raise to 26bb: A4s KQs
+Half fold, half call: JJ TT AJs ATs
+Every other hand folds or is not in the range here.
+UTG1 facing a 3-bet from CO
+Fold 54.3%, call 26.2%, raise to 26bb 18.0%, all-in 1.5%.
+Always raise to 26bb: AA KK AKs
+Always call: QQ 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AKo
+Half fold, half raise to 26bb: A4s KQs
+Half fold, half call: JJ TT 88 77* AJs ATs A5s
+Every other hand folds or is not in the range here.
+UTG1 facing a 3-bet from BTN
+Fold 52.4%, call 28.0%, raise to 26bb 19.0%, all-in 0.6%.
+Always raise to 26bb: AA KK AKs
+Always call: QQ 66* 55* 44* AQs T9s* 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AJs AKo
+Half fold, half call: JJ TT 99 88 77* ATs A5s KJs
+Every other hand folds or is not in the range here.
+UTG1 facing a 3-bet from BB
+Fold 55.4%, call 34.2%, raise to 28bb 10.5%.
+Always raise to 28bb: AA
+Always call: QQ 66* 44* AQs T9s* 87s* 76s* 65s* 54s*
+Half call, half raise to 28bb: KK AKs AKo
+Half fold, half call: JJ TT 99 88 77* 55* AJs ATs A5s KQs JTs
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from LJ
+Fold 58.9%, call 22.5%, raise to 26bb 13.3%, all-in 5.4%.
+Always raise to 26bb: AA
+Always call: QQ 66* 55* 44* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK AKs
+Half call, half raise to 26bb: A5s KQs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: A4s
+Half fold, half call: JJ TT 88 77* AJs ATs KJs T9s*
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from HJ
+Fold 56.8%, call 24.5%, raise to 26bb 13.8%, all-in 5.0%.
+Always raise to 26bb: AA AKs
+Always call: QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: AJs A5s KQs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: A4s
+Half fold, half call: TT 99 88 77* ATs KJs T9s*
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from CO
+Fold 54.4%, call 26.4%, raise to 26bb 14.9%, all-in 4.4%.
+Always raise to 26bb: AA AKs
+Always call: QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: AJs A5s KQs KJs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: A4s
+Half fold, half call: TT 99 88 77* ATs T9s*
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from BTN
+Fold 51.9%, call 28.9%, raise to 26bb 15.9%, all-in 3.3%.
+Always raise to 26bb: AA AKs
+Always call: QQ JJ 66* 55* 44* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: AJs ATs KJs KTs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: A4s
+Half fold, half call: TT 99 88 77* A5s KQs JTs T9s*
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from SB
+Fold 54.2%, call 34.1%, raise to 26bb 7.6%, all-in 4.1%.
+Always call: QQ JJ 66* 44* AQs AJs KQs 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AA AKs A5s A4s
+Half call, half all-in: KK AKo
+Half fold, half call: TT 88 77* 55* ATs KJs QJs JTs T9s*
+Every other hand folds or is not in the range here.
+MP facing a 3-bet from BB
+Fold 54.8%, call 36.1%, raise to 28bb 7.7%, all-in 1.4%.
+Always call: KK QQ 44* AQs AJs ATs KQs 87s* 76s* 65s* 54s* AKo
+Half call, half raise to 28bb: AA AKs
+Half fold, half call: JJ TT 99 88 77* 66* 55* A5s JTs T9s*
+Every other hand folds or is not in the range here.
+LJ facing a 3-bet from HJ
+Fold 58.0%, call 23.1%, raise to 26bb 13.1%, all-in 5.8%.
+Always raise to 26bb: AA AKs
+Always call: QQ 55* 44* 33* 22* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: JJ AJs A5s KQs KJs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: K6s*
+Half fold, half call: TT 99 88 77 66* ATs T9s
+Every other hand folds or is not in the range here.
+LJ facing a 3-bet from CO
+Fold 55.6%, call 25.1%, raise to 26bb 14.3%, all-in 5.0%.
+Always raise to 26bb: AA AKs
+Always call: QQ JJ 55* 44* 33* AQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: AJs ATs A5s KQs KJs KTs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: K6s*
+Half fold, half call: TT 99 88 77 66* JTs
+Every other hand folds or is not in the range here.
+LJ facing a 3-bet from BTN
+Fold 52.6%, call 28.1%, raise to 26bb 15.1%, all-in 4.2%.
+Always raise to 26bb: AA AKs
+Always call: QQ JJ 55* 44* 33* 22* AQs KQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: AJs ATs A5s KJs KTs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: A4s
+Half fold, half call: TT 99 88 77 66* A9s JTs
+Every other hand folds or is not in the range here.
+LJ facing a 3-bet from SB
+Fold 53.5%, call 35.3%, raise to 26bb 6.9%, all-in 4.3%.
+Always call: QQ JJ 44* 33* AQs AJs A5s KQs KJs 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AA AKs A4s
+Half call, half all-in: KK AKo
+Half fold, half raise to 26bb: K7s* K6s*
+Half fold, half call: TT 99 88 77 66* 55* ATs KTs QJs JTs T9s
+Every other hand folds or is not in the range here.
+LJ facing a 3-bet from BB
+Fold 55.2%, call 35.5%, raise to 28bb 5.2%, all-in 4.1%.
+Always call: QQ JJ 44* 33* 22* AQs AJs ATs A5s KQs 87s* 76s* 65s* 54s*
+Half call, half raise to 28bb: AA AKs
+Half call, half all-in: KK AKo
+Half fold, half call: TT 99 88 77 66* 55* A8s A4s KJs KTs QJs QTs JTs T9s
+Every other hand folds or is not in the range here.
+HJ facing a 3-bet from CO
+Fold 57.5%, call 24.4%, raise to 26bb 14.7%, all-in 3.4%.
+Always raise to 26bb: AA AKs
+Always call: JJ TT 44* 33* 22* AQs ATs KQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK
+Half call, half raise to 26bb: QQ AJs A5s KJs KTs
+Half call, half all-in: AKo
+Half fold, half raise to 26bb: K6s* AQo
+Half fold, half call: 99 88 77 66 55* A9s JTs
+Every other hand folds or is not in the range here.
+HJ facing a 3-bet from BTN
+Fold 53.5%, call 28.1%, raise to 26bb 15.6%, all-in 2.9%.
+Always raise to 26bb: AA AKs KJs
+Always call: JJ TT 99 55* 44* 33* 22* AQs AJs KQs 87s* 76s* 65s* 54s*
+Half raise to 26bb, half all-in: KK AKo
+Half call, half raise to 26bb: QQ ATs A5s KTs AQo
+Half fold, half raise to 26bb: K6s*
+Half fold, half call: 88 77 66 A9s A4s QTs JTs T9s
+Every other hand folds or is not in the range here.
+HJ facing a 3-bet from SB
+Fold 52.5%, call 37.5%, raise to 26bb 6.9%, all-in 3.1%.
+Always call: QQ JJ TT 44* 33* 22* AQs AJs ATs A5s KQs KJs KTs QJs JTs 87s* 76s* 65s* 54s*
+Half call, half raise to 26bb: AA AKs A4s K6s*
+Half call, half all-in: KK AKo
+Half fold, half call: 99 88 77 66 55* QTs T9s 98s* AQo
+Every other hand folds or is not in the range here.
+HJ facing a 3-bet from BB
+Fold 54.2%, call 36.8%, raise to 28bb 5.1%, all-in 4.0%.
+Always call: QQ JJ TT 33* 22* AKs AQs AJs ATs A5s A4s KQs KJs KTs QJs 87s* 76s* 65s* 54s*
+Half call, half raise to 28bb: AA
+Half call, half all-in: KK AKo
+Half fold, half call: 99 88 77 66 55* 44* A8s QTs JTs T9s 98s* AQo
+Every other hand folds or is not in the range here.
+CO facing a 3-bet from BTN
+Fold 54.2%, call 27.2%, raise to 26bb 16.8%, all-in 1.9%.
+Always raise to 26bb: AA KK QQ AKs
+Always call: 99 88 77 66 44* 33* 22* AQs AJs KQs QTs JTs 76s* 65s* 54s*
+Half raise to 26bb, half all-in: AKo
+Half call, half raise to 26bb: TT ATs A8s A5s A4s KJs KTs K9s QJs AQo
+Half call, half all-in: JJ
+Half fold, half call: 55 A9s T9s
+Every other hand folds or is not in the range here.
+CO facing a 3-bet from SB
+Fold 52.8%, call 37.2%, raise to 26bb 8.8%, all-in 1.2%.
+Always raise to 26bb: AKs
+Always call: QQ TT 99 88 33* 22* AQs AJs ATs A5s A4s KQs KJs KTs QJs QTs JTs T9s 87s* 76s* 65s* 54s* AKo AQo
+Half call, half raise to 26bb: AA KK JJ K6s
+Half fold, half call: 77 66 55 44* A9s J9s
+Every other hand folds or is not in the range here.
+CO facing a 3-bet from BB
+Fold 55.7%, call 34.4%, raise to 28bb 7.8%, all-in 2.1%.
+Always call: JJ TT 99 AQs AJs ATs A5s A4s KQs KJs KTs QJs QTs JTs 65s* 54s*
+Half call, half raise to 28bb: AA KK QQ AKs A8s AQo
+Half call, half all-in: AKo
+Half fold, half raise to 28bb: K5s
+Half fold, half call: 88 77 66 33* 22* A9s A7s K9s K6s T9s 87s* 76s* KQo
+Every other hand folds or is not in the range here.
+BTN facing a 3-bet from SB
+Fold 51.6%, call 39.1%, raise to 26bb 6.9%, all-in 2.5%.
+Always raise to 26bb: KK AKs
+Always call: 99 88 77 66 55 44 33 22* AQs AJs ATs A9s A8s A7s A3s KQs KJs KTs K9s K6s QJs QTs Q9s JTs J9s T9s T8s 98s 87s 76s 65s 54s AQo AJo KQo
+Half raise to 26bb, half all-in: AKo
+Half call, half raise to 26bb: AA QQ TT
+Half call, half all-in: JJ A5s A4s
+Half fold, half raise to 26bb: ATo
+Half fold, half call: A6s K8s J8s KJo
+Every other hand folds or is not in the range here.
+BTN facing a 3-bet from BB
+Fold 55.7%, call 34.6%, raise to 28bb 7.2%, all-in 2.5%.
+Always raise to 28bb: KK AKs
+Always call: TT 99 88 77 66 AQs AJs ATs A9s A8s A7s A6s A5s A4s KQs KJs KTs K9s K6s QJs QTs Q9s JTs J9s T9s T8s 76s 54s AQo KQo
+Half raise to 28bb, half all-in: AKo
+Half call, half raise to 28bb: AA QQ AJo
+Half call, half all-in: JJ A3s
+Half fold, half call: 55 44 33 A2s K8s 98s 87s 65s KJo
+Every other hand folds or is not in the range here.
+SB facing a 3-bet from BB
+Fold 65.7%, call 20.1%, raise to 28bb 13.5%, all-in 0.7%.
+Always raise to 28bb: AA KK QQ JJ AKs AQs AKo AJo
+Always call: 99 88 77 AJs ATs A9s A8s A7s A6s A5s A4s KQs KJs KTs K8s QJs QTs Q9s JTs J9s T9s
+Half call, half raise to 28bb: TT A3s K9s KQo
+Half call, half all-in: AQo
+Half fold, half raise to 28bb: K5s ATo
+Half fold, half call: 66 55 K7s K6s T8s
+Every other hand folds or is not in the range here.
+More spots are in the PDF only.
+* A hand that reaches this spot only part of the time.
+These charts come from RangeConverter's Hold'em sims. For every sim, site and stake we cover, see the Hold'em cash solver page.
+More free charts
+Cash
+6-max 40bb cash
+6-max 100bb cash
+6-max 200bb cash
+8-max straddle cash
+Heads-up 100bb cash (PokerStars)
+Heads-up 100bb cash (GGPoker)
+6-max 100bb cash, small stakes (100z)
+Tournament
+8-max tournament 100bb
+8-max tournament 60bb
+8-max tournament 50bb
+8-max tournament 40bb
+8-max tournament 30bb
+8-max tournament 20bb
+8-max tournament 10bb
+All free charts.
+How this page is made: RangeConverter's solver output, each hand rounded to 50%, as in the PDF. Exact frequencies for every hand and every other spot are in RangeConverter's plans.
+Back to the blog
+↑
+Top
+Your cookie preferences
+Choose whether to allow optional cookies.
+Cookie policy
+Decline optional
+Accept optional
+RangeConverter
+support@rangeconverter.com
+Games
+PLO, PLO5, PLO6
+BigO
+Short Deck
+Hold’em cash
+MTT
+Spins
+Products
+Reg
+Pro
+Solutions library
+API
+Services
+Custom solutions
+Custom software
+Coaching and staking groups
+Links
+Blog
+Free strategy reports
+Free charts
+Videos
+Downloads
+FAQ
+Affiliate programme
+Privacy policy
+© RangeConverter.com · Stratech Solutions Ltd. · All rights reserved.
+
