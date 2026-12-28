@@ -8,8 +8,8 @@ fail(){ [[ -n "$qpid" ]] && kill $qpid 2>/dev/null; echo "GATE_FAIL $1"; exit 1;
 cd "$P" || fail "no project"
 node --check web/app.js >/dev/null 2>&1 || fail "app.js syntax"
 node -e "require('fs').readFileSync('web/home.html','utf8')" || fail "home.html unreadable"
-cargo build --release 2>&1 | grep -q "^error" && fail "build"
-cargo test --release --no-run >/dev/null 2>&1 || fail "test build"
+cargo build --release --locked 2>&1 | grep -q "^error" && fail "build"
+cargo test --release --no-run --locked >/dev/null 2>&1 || fail "test build"
 B=$(ls -t target-dev/release/deps/poker_trainer-* | grep -v '\.d$' | head -1)
 mkdir -p "$T/td" && cp "$REAL/eq169.bin" "$T/td/" || fail "eq169"
 R=$(POKER_DATA="$T/td" perl -e 'alarm 600; exec @ARGV' "$B" 2>&1 | grep "test result"); echo "tests: $R"

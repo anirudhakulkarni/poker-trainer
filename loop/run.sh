@@ -29,13 +29,17 @@ POKER_DATA="$W/inputs" POKER_PORT=7791 "$HOME/Applications/Poker Trainer.app/Con
 for op in insights stats; do curl -s -m 120 -X POST -d '{}' "http://127.0.0.1:7791/api/$op" > "$W/inputs/$op.json"; done; kill $sp 2>/dev/null
 grep "Fix: open" review/audit/FINDINGS.md > "$W/inputs/audit_open.txt" 2>/dev/null
 cp "$W/inputs/eq169.bin" "$W/eq169.bin"
-snap="$L/snapshots/$(date +%Y%m%d-%H%M%S).tgz"; tar czf "$snap" src web Cargo.toml build.sh review/agree.py review/qa && echo "snapshot $snap"
+snap="$L/snapshots/$(date +%Y%m%d-%H%M%S).tgz"; tar czf "$snap" src web Cargo.toml Cargo.lock build.sh review/agree.py review/qa && echo "snapshot $snap"
 /usr/bin/python3 -I - "$STATE" "$today" $((runs + 1)) <<'PY'
 import json,sys,os; p,d,n=sys.argv[1:]; s=json.load(open(p)) if os.path.exists(p) else {}; s.update(day=d,runs=int(n)); json.dump(s,open(p,'w'))
 PY
 perl -e 'alarm 5400; exec @ARGV' "$HOME/.local/bin/claude" -p "$(cat "$L/prompt.md")" --model opus --add-dir "$P" \
-  --allowedTools "Read" "Edit" "Write" "Glob" "Grep" "Bash(cargo build:*)" "Bash(cargo test:*)" "Bash(CARGO_TARGET_DIR=target-dev cargo:*)" "Bash(POKER_DATA=loop/work CARGO_TARGET_DIR=target-dev cargo test:*)" "Bash(python3 -I review/agree.py:*)" "Bash(sqlite3:*)" "Bash(node --check:*)" "Bash(ls:*)" "Bash(cp:*)" "Bash(mkdir:*)" "Bash(grep:*)" \
+  --allowedTools "Read" "Edit" "Write" "Glob" "Grep" "Bash(cargo build:*)" "Bash(cargo test:*)" "Bash(CARGO_TARGET_DIR=target-dev cargo build:*)" "Bash(CARGO_TARGET_DIR=target-dev cargo test:*)" "Bash(POKER_DATA=loop/work CARGO_TARGET_DIR=target-dev cargo test:*)" "Bash(python3 -I review/agree.py:*)" "Bash(sqlite3 loop/work/:*)" "Bash(sqlite3 -readonly loop/work/:*)" "Bash(node --check:*)" "Bash(ls:*)" "Bash(mkdir:*)" "Bash(grep:*)" \
+  --disallowedTools "Edit(Cargo.toml)" "Edit(Cargo.lock)" "Edit(build.sh)" "Edit(phone.sh)" "Edit(loop/**)" "Edit(review/qa/**)" \
   --permission-mode dontAsk > "$W/claude.out" 2>&1
+# Claude may only touch the copy of the data in loop/work (sqlite3 is scoped there, cp is gone) and may not change dependencies,
+# the build, the gate or its own prompt: the real database, Cargo.toml/Cargo.lock, build.sh and loop/ are off limits.
+# An Edit(path) deny rule covers Write too (Claude Code checks every file-editing tool against Edit rules).
 echo "claude exit $?"; tail -40 "$W/claude.out"
 verdict=$(tail -1 "$W/claude.out" | tr -d '[:space:]')
 if [[ "$verdict" == "CHANGED" ]]; then
