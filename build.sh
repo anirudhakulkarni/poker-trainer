@@ -2,7 +2,8 @@
 # Rebuild the app after changing anything: ./build.sh
 set -e
 cd "$(dirname "$0")"
-cargo build --release
+export PATH="$HOME/.cargo/bin:$PATH" # rustup installs cargo here; the loop sets the same path in loop/run.sh
+cargo build --release --locked # --locked: Cargo.lock is the source of truth; a dependency change must be committed on purpose
 A="$HOME/Applications/Poker Trainer.app"; T=$(mktemp -d)
 mkdir -p "$T/P.app/Contents/MacOS" "$T/P.app/Contents/Resources" "$T/i.iconset"
 cp target/release/poker-trainer "$T/P.app/Contents/MacOS/"
