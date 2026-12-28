@@ -29,11 +29,11 @@ POKER_DATA="$W/inputs" POKER_PORT=7791 "$HOME/Applications/Poker Trainer.app/Con
 for op in insights stats; do curl -s -m 120 -X POST -d '{}' "http://127.0.0.1:7791/api/$op" > "$W/inputs/$op.json"; done; kill $sp 2>/dev/null
 grep "Fix: open" review/audit/FINDINGS.md > "$W/inputs/audit_open.txt" 2>/dev/null
 cp "$W/inputs/eq169.bin" "$W/eq169.bin"
-snap="$L/snapshots/$(date +%Y%m%d-%H%M%S).tgz"; tar czf "$snap" src web Cargo.toml Cargo.lock build.sh review/agree.py review/qa && echo "snapshot $snap"
+snap="$L/snapshots/$(date +%Y%m%d-%H%M%S).tgz"; tar czf "$snap" src web mac Cargo.toml Cargo.lock build.sh review/agree.py review/look.swift review/qa && echo "snapshot $snap"
 /usr/bin/python3 -I - "$STATE" "$today" $((runs + 1)) <<'PY'
 import json,sys,os; p,d,n=sys.argv[1:]; s=json.load(open(p)) if os.path.exists(p) else {}; s.update(day=d,runs=int(n)); json.dump(s,open(p,'w'))
 PY
-perl -e 'alarm 5400; exec @ARGV' "$HOME/.local/bin/claude" -p "$(cat "$L/prompt.md")" --model opus --add-dir "$P" \
+POKER_DATA="$W/td" perl -e 'alarm 5400; exec @ARGV' "$HOME/.local/bin/claude" -p "$(cat "$L/prompt.md")" --model opus --add-dir "$P" \
   --allowedTools "Read" "Edit" "Write" "Glob" "Grep" "Bash(cargo build:*)" "Bash(cargo test:*)" "Bash(CARGO_TARGET_DIR=target-dev cargo build:*)" "Bash(CARGO_TARGET_DIR=target-dev cargo test:*)" "Bash(POKER_DATA=loop/work CARGO_TARGET_DIR=target-dev cargo test:*)" "Bash(python3 -I review/agree.py:*)" "Bash(sqlite3 loop/work/:*)" "Bash(sqlite3 -readonly loop/work/:*)" "Bash(node --check:*)" "Bash(ls:*)" "Bash(mkdir:*)" "Bash(grep:*)" \
   --disallowedTools "Edit(Cargo.toml)" "Edit(Cargo.lock)" "Edit(build.sh)" "Edit(phone.sh)" "Edit(loop/**)" "Edit(review/qa/**)" \
   --permission-mode dontAsk > "$W/claude.out" 2>&1
